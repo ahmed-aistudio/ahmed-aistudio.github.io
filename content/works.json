@@ -1,0 +1,305 @@
+{
+  "works": [
+    {
+      "title": "DELMA",
+      "title_en": "",
+      "slug": "delma",
+      "category": [
+        "ads"
+      ],
+      "kind": "product",
+      "layout": "",
+      "summary_ar": "ساعة حقيقية صوّرتها بالجوال، ثم بنيت لها حملة كاملة: صورة استوديو، وفيلمان إعلانيان، وثلاثة إعلانات. عمل شخصي يُظهر ما أستطيع صنعه لمنتجك.",
+      "summary_en": "A real watch, photographed on a phone, then given a full campaign: a studio shot, two ad films and three ads. A personal project that shows what I can do for your product.",
+      "deliverables_ar": "صورة استوديو، فيلمان إعلانيان، ثلاثة إعلانات",
+      "deliverables_en": "Studio shot, two ad films, three ads",
+      "hero": "/assets/delma-hero.webp",
+      "video": "/uploads/delma-ad-film.mp4",
+      "poster": "/uploads/delma-ad-film-poster.webp",
+      "cover": "/uploads/delma-studio.webp",
+      "cover_caption_ar": "من صورة الجوال إلى صورة الاستوديو",
+      "cover_caption_en": "From phone photo to studio shot",
+      "before": "/uploads/delma-phone.webp",
+      "gallery": [
+        {
+          "image": "/uploads/delma-ad-navy.webp",
+          "caption_ar": "إعلان الحملة الرئيسي",
+          "caption_en": "Main campaign ad"
+        },
+        {
+          "image": "/uploads/delma-ad-cream.webp",
+          "caption_ar": "إعلان بخلفية فاتحة",
+          "caption_en": "Light version"
+        },
+        {
+          "image": "/uploads/delma-ad-emblem.webp",
+          "caption_ar": "إعلان تفاصيل الميناء",
+          "caption_en": "Dial detail ad"
+        },
+        {
+          "image": "/uploads/delma-dark.webp",
+          "caption_ar": "لقطة ماكرو",
+          "caption_en": "Macro shot"
+        },
+        {
+          "video": "/uploads/delma-story-film.mp4",
+          "image": "/uploads/delma-story-film-poster.webp",
+          "caption_ar": "الفيلم الثاني",
+          "caption_en": "Second film"
+        }
+      ],
+      "youtube": "",
+      "stage": {
+        "after": "/uploads/delma-studio-wide.webp",
+        "before": "/uploads/delma-phone.webp",
+        "left": 27.4414,
+        "width": 43.0664,
+        "before_title_ar": "صورة جوال عادية",
+        "before_title_en": "An ordinary phone photo",
+        "before_text_ar": "بدون استوديو، وبدون إضاءة، وبدون مصوّر.",
+        "before_text_en": "No studio. No lighting. No photographer.",
+        "after_title_ar": "نفس الساعة.\nنفس العقارب.\nعالم آخر.",
+        "after_title_en": "Same watch.\nSame hands.\nAnother world.",
+        "after_text_ar": "لم تُصوَّر من جديد. هذه صورة الجوال نفسها بعد أن عملت عليها.",
+        "after_text_en": "It was never photographed again. This is the same phone photo after I worked on it."
+      },
+      "sources": [
+        {
+          "image": "/uploads/delma-source-1.webp"
+        },
+        {
+          "image": "/uploads/delma-source-2.webp"
+        },
+        {
+          "image": "/uploads/delma-source-3.webp"
+        }
+      ]
+    },
+    {
+      "title": "حلويات بيتية",
+      "title_en": "Homemade Sweets",
+      "slug": "homemade-sweets",
+      "category": [
+        "ads"
+      ],
+      "kind": "real",
+      "layout": "tall",
+      "summary_ar": "مشروع حلويات منزلي حقيقي. كانت صور منتجاته من الجوال، فحوّلتها إلى صور احترافية تفتح الشهية، وصممت له قائمة الأسعار. اسحب الخط في أي صورة لترى الفرق.",
+      "summary_en": "A real home-made sweets business. Its product photos were taken on a phone; I turned them into appetising professional shots and designed its price menu. Drag the line on any picture to see the difference.",
+      "deliverables_ar": "تحويل صور الجوال إلى صور احترافية، صور منتجات، تصميم قائمة الأسعار",
+      "deliverables_en": "Phone photos made professional, product shots, price menu design",
+      "hero": "",
+      "video": "",
+      "poster": "",
+      "cover": "/uploads/sweets-pastry-after.webp",
+      "before": "/uploads/sweets-pastry-before.webp",
+      "cover_caption_ar": "المعجنات: قبل وبعد",
+      "cover_caption_en": "Pastries: before and after",
+      "gallery": [
+        {
+          "image": "/uploads/sweets-maamoul-after.webp",
+          "caption_ar": "علبة المعمول: قبل وبعد",
+          "caption_en": "Ma'amoul box: before and after",
+          "before": "/uploads/sweets-maamoul-before.webp"
+        },
+        {
+          "image": "/uploads/sweets-choc-cake-hd.webp",
+          "caption_ar": "كعكة الشوكولاتة",
+          "caption_en": "Chocolate cake"
+        },
+        {
+          "image": "/uploads/sweets-bouquet-hd.webp",
+          "caption_ar": "باقة الشوكولاتة",
+          "caption_en": "Chocolate bouquet"
+        },
+        {
+          "image": "/uploads/sweets-plate.webp",
+          "caption_ar": "طبق المعجنات",
+          "caption_en": "Pastry plate"
+        },
+        {
+          "image": "/uploads/sweets-cups.webp",
+          "caption_ar": "كاسات الحلى",
+          "caption_en": "Dessert cups"
+        },
+        {
+          "image": "/uploads/sweets-price-list.webp",
+          "caption_ar": "تصميم قائمة الأسعار",
+          "caption_en": "Price menu design"
+        }
+      ],
+      "youtube": ""
+    },
+    {
+      "title": "MOCHI",
+      "title_en": "",
+      "slug": "mochi",
+      "category": [
+        "brand",
+        "ads"
+      ],
+      "kind": "concept",
+      "layout": "",
+      "summary_ar": "علامة شوكولاتة فاخرة صنعتها من الصفر حتى الإعلان: الشعار والألوان والتغليف، ثم صور المنتجات وفيلم إعلاني يُبرز لمعان الشوكولاتة وفخامة العلبة.",
+      "summary_en": "A luxury chocolate brand built from scratch to the ad: logo, colours and packaging, then product photography and an ad film that bring out the gloss of the chocolate and the richness of the box.",
+      "deliverables_ar": "شعار وهوية بصرية، تصميم التغليف، صور منتجات، فيلم إعلاني",
+      "deliverables_en": "Logo and identity, packaging design, product photos, ad film",
+      "hero": "",
+      "video": "/uploads/mochi-film.mp4",
+      "poster": "/uploads/mochi-film-poster.webp",
+      "cover": "/uploads/mochi-gold.webp",
+      "cover_caption_ar": "شوكولاتة على الذهب",
+      "cover_caption_en": "Chocolates on gold",
+      "before": "",
+      "gallery": [
+        {
+          "image": "/uploads/mochi-identity.webp",
+          "caption_ar": "عناصر الهوية",
+          "caption_en": "Identity set"
+        },
+        {
+          "image": "/uploads/mochi-truffles.webp",
+          "caption_ar": "تشكيلة الترافل",
+          "caption_en": "Truffle selection"
+        },
+        {
+          "image": "/uploads/mochi-open-box.webp",
+          "caption_ar": "العلبة مفتوحة",
+          "caption_en": "Open box"
+        },
+        {
+          "image": "/uploads/mochi-box-marble.webp",
+          "caption_ar": "العلبة على الرخام",
+          "caption_en": "Box on marble"
+        },
+        {
+          "image": "/uploads/mochi-macro.webp",
+          "caption_ar": "لقطة ماكرو",
+          "caption_en": "Macro shot"
+        },
+        {
+          "image": "/uploads/mochi-logo-scene.webp",
+          "caption_ar": "الشعار في مشهد",
+          "caption_en": "Logo scene"
+        },
+        {
+          "image": "/uploads/mochi-board.webp",
+          "caption_ar": "لوحة الهوية",
+          "caption_en": "Identity board"
+        },
+        {
+          "image": "/uploads/mochi-colors.webp",
+          "caption_ar": "ألوان العلامة",
+          "caption_en": "Brand colours"
+        },
+        {
+          "image": "/uploads/mochi-post.webp",
+          "caption_ar": "منشور سوشال ميديا",
+          "caption_en": "Social post"
+        }
+      ],
+      "youtube": ""
+    },
+    {
+      "title": "سيدتي",
+      "category": [
+        "brand"
+      ],
+      "summary_ar": "علامة حقائب مصنوعة يدوياً شعارها «أناقة تشبهكِ»: صممت الشعار والهوية، وحوّلت صور المنتجات إلى صور إعلانية فاخرة، وصممت إعلانات العروض.",
+      "summary_en": "A handmade handbag brand whose motto is “Elegance that looks like you”: logo and identity, luxury product photography and promotional ads.",
+      "cover": "/uploads/sayyidati-tote.webp",
+      "cover_caption_ar": "حقيبة على الرخام",
+      "cover_caption_en": "Tote on marble",
+      "gallery": [
+        {
+          "image": "/uploads/sayyidati-macro.webp",
+          "caption_ar": "تفاصيل الخياطة اليدوية",
+          "caption_en": "Hand-stitching detail"
+        },
+        {
+          "image": "/uploads/sayyidati-campaign.webp",
+          "caption_ar": "صورة الحملة",
+          "caption_en": "Campaign shot"
+        },
+        {
+          "image": "/uploads/sayyidati-silk.webp",
+          "caption_ar": "على الحرير الأبيض",
+          "caption_en": "On white silk"
+        },
+        {
+          "image": "/uploads/sayyidati-crossbody.webp",
+          "caption_ar": "مجموعة حقائب الكتف",
+          "caption_en": "Crossbody collection"
+        },
+        {
+          "image": "/uploads/sayyidati-offer.webp",
+          "caption_ar": "إعلان عرض خاص",
+          "caption_en": "Special offer ad"
+        }
+      ],
+      "before": "",
+      "video": "",
+      "youtube": "",
+      "title_en": "Sayyidati",
+      "slug": "sayyidati",
+      "kind": "real",
+      "layout": "",
+      "hero": "",
+      "deliverables_ar": "شعار وهوية بصرية، صور منتجات فاخرة، إعلانات عروض",
+      "deliverables_en": "Logo and identity, luxury product photos, offer ads"
+    },
+    {
+      "title": "LAVORO",
+      "category": [
+        "brand"
+      ],
+      "summary_ar": "علامة أزياء رجالية: شعار بنجمة ذهبية، وهوية متكاملة، وصور منتجات، وحملة إعلانية على اللوحات.",
+      "summary_en": "A menswear label: a logo with a gold star, a complete identity, product photography and a billboard campaign.",
+      "cover": "/uploads/lavoro-collection.webp",
+      "cover_caption_ar": "المجموعة",
+      "cover_caption_en": "The collection",
+      "gallery": [
+        {
+          "image": "/uploads/lavoro-logo.webp",
+          "caption_ar": "الشعار",
+          "caption_en": "Logo"
+        },
+        {
+          "image": "/uploads/lavoro-embroidery.webp",
+          "caption_ar": "الشعار مطرزاً",
+          "caption_en": "Embroidered logo"
+        },
+        {
+          "image": "/uploads/lavoro-still-life.webp",
+          "caption_ar": "صورة منتجات",
+          "caption_en": "Product still life"
+        },
+        {
+          "image": "/uploads/lavoro-watch.webp",
+          "caption_ar": "الساعة",
+          "caption_en": "The watch"
+        },
+        {
+          "image": "/uploads/lavoro-lifestyle.webp",
+          "caption_ar": "صورة أسلوب حياة",
+          "caption_en": "Lifestyle shot"
+        },
+        {
+          "image": "/uploads/lavoro-billboards.webp",
+          "caption_ar": "الحملة على اللوحات",
+          "caption_en": "Billboard campaign"
+        }
+      ],
+      "before": "",
+      "video": "",
+      "youtube": "",
+      "title_en": "",
+      "slug": "lavoro",
+      "kind": "concept",
+      "layout": "",
+      "hero": "",
+      "deliverables_ar": "شعار وهوية متكاملة، صور منتجات، لوحات إعلانية",
+      "deliverables_en": "Logo and full identity, product photos, billboards"
+    }
+  ]
+}
