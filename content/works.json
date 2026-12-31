@@ -274,23 +274,21 @@
       "cover_caption_en": "Campaign shot",
       "worlds_title_ar": "حقيبة واحدة. وكل صورة تقول شيئاً آخر.",
       "worlds_title_en": "One bag. Every picture says something else.",
-      "worlds_who_ar": "العميلة ترى",
-      "worlds_who_en": "She sees",
       "worlds": [
         {
           "image": "/uploads/sy-world-home.webp",
           "name_ar": "صورة الجوال",
           "name_en": "Phone photo",
           "note_ar": "حقيبة فوق بطانية",
-          "note_en": "a bag on a blanket",
+          "note_en": "A bag on a blanket",
           "color": "#0b2145"
         },
         {
           "image": "/uploads/sy-world-studio.webp",
           "name_ar": "الاستوديو",
           "name_en": "Studio",
-          "note_ar": "منتجاً يستحق الثقة",
-          "note_en": "a product she can trust",
+          "note_ar": "منتج يستحق الثقة",
+          "note_en": "A product you can trust",
           "color": "#4b3a2d"
         },
         {
@@ -298,7 +296,7 @@
           "name_ar": "صباح الرخام",
           "name_en": "Marble morning",
           "note_ar": "أسلوب حياة تتمناه",
-          "note_en": "a life she wants",
+          "note_en": "A life to wish for",
           "color": "#57514a"
         },
         {
@@ -306,15 +304,15 @@
           "name_ar": "المتجر الفاخر",
           "name_en": "Luxury store",
           "note_ar": "قيمة أعلى من السعر",
-          "note_en": "value beyond the price",
+          "note_en": "Worth more than its price",
           "color": "#3a2213"
         },
         {
           "image": "/uploads/sy-world-worn.webp",
           "name_ar": "على كتفها",
           "name_en": "On her shoulder",
-          "note_ar": "نفسها وهي تحملها",
-          "note_en": "herself carrying it",
+          "note_ar": "كأنها صُنعت لها",
+          "note_en": "As if it were made for her",
           "color": "#1c120e"
         }
       ],

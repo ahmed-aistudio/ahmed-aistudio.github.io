@@ -96,13 +96,11 @@ collections:
                   - { name: image, label: "الصورة (طولية 4×5 والمنتج في نفس الموضع)", widget: image }
                   - { name: name_ar, label: الاسم بالعربية, widget: string }
                   - { name: name_en, label: الاسم بالإنجليزية, widget: string, required: false }
-                  - { name: note_ar, label: "ماذا ترى العميلة؟ بالعربية", widget: string, required: false }
-                  - { name: note_en, label: "ماذا ترى العميلة؟ بالإنجليزية", widget: string, required: false }
+                  - { name: note_ar, label: "العبارة فوق الصورة بالعربية", widget: string, required: false }
+                  - { name: note_en, label: "العبارة فوق الصورة بالإنجليزية", widget: string, required: false }
                   - { name: color, label: "لون الخلفية حول الصورة (غامق)", widget: color, required: false }
               - { name: worlds_title_ar, label: "عنوان العوالم بالعربية (اختياري)", widget: string, required: false }
               - { name: worlds_title_en, label: "عنوان العوالم بالإنجليزية (اختياري)", widget: string, required: false }
-              - { name: worlds_who_ar, label: "مَن يرى؟ (مثال: العميلة ترى)", widget: string, required: false }
-              - { name: worlds_who_en, label: "مَن يرى؟ بالإنجليزية (مثال: She sees)", widget: string, required: false }
               - name: scene
                 label: "مكان واحد ومنتجات تتبدل (المكان نفسه في كل الصور)"
                 label_singular: منتج
