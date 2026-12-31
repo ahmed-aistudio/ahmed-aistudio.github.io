@@ -412,7 +412,7 @@ h4{margin:0;font-weight:700;line-height:1.35;text-wrap:balance}
 @media(max-width:760px){.svc{grid-template-columns:minmax(0,1fr)}.s.main{grid-row:auto}}
 
 /* process */
-.route{position:relative;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px;padding-top:36px}
+.route{position:relative;list-style:none;margin:0;padding:36px 0 0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px}
 .route::before{content:"";position:absolute;top:14px;inset-inline:4%;height:3px;border-radius:3px;background:linear-gradient(to left,var(--blue),color-mix(in srgb,var(--blue) 22%,var(--line)))}
 :root[dir=ltr] .route::before{background:linear-gradient(to right,var(--blue),color-mix(in srgb,var(--blue) 22%,var(--line)))}
 .st{position:relative;display:flex;flex-direction:column;gap:6px}
