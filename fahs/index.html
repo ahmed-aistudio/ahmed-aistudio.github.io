@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow">
+<title>فحص الشبكة | Ahmed AI Studio</title>
+<style>
+@font-face{font-family:P;font-weight:400;src:url(../assets/fonts/plex-ar-400.woff2)}@font-face{font-family:P;font-weight:700;src:url(../assets/fonts/plex-ar-700.woff2)}
+*{box-sizing:border-box;margin:0}body{font:17px/1.7 P,system-ui,sans-serif;background:#f3f6fa;color:#0b0c11;padding:18px 16px 40px;max-width:560px;margin:auto}
+h1{font-size:27px;line-height:1.4}.c{background:#fff;border-radius:18px;padding:16px 18px;margin-top:14px;box-shadow:0 0 0 1px #e1e6ee}
+ol{padding-inline-start:22px}button{width:100%;min-height:60px;border:0;border-radius:99px;background:#0f6fd8;color:#fff;font:700 20px P,sans-serif;margin-top:14px}button:disabled{background:#8fa6c4}
+.r{display:flex;align-items:center;gap:12px;padding:9px 0;border-bottom:1px solid #eef1f5}.r:last-child{border:0}.r b{flex:1;font-weight:400;line-height:1.45}.r b strong{font-weight:700}
+.r i{font-style:normal;flex:none;min-width:96px;text-align:center;border-radius:99px;padding:3px 10px;font-size:15px;background:#eef1f5;color:#5a6272}.ok i{background:#d9f5e4;color:#0c6b39}.no i{background:#fde0e0;color:#a31616}
+#s{font-weight:700;font-size:19px}#n{margin-top:6px;color:#4b5160}.w{background:#fff3d6;box-shadow:0 0 0 1px #f0d48a}[hidden]{display:none}
+</style>
+</head>
+<body>
+<h1>أي الخوادم تفتح على شبكتك؟</h1>
+<div class="c" id="h"><ol><li>أطفئ الـ VPN الآن، ولا تغلق هذه الصفحة.</li><li>اضغط الزر وانتظر نصف دقيقة تقريباً.</li><li>خذ لقطة شاشة للنتيجة وأرسلها.</li></ol></div>
+<button id="go">أطفأت الـ VPN، ابدأ الفحص</button>
+<div class="c" id="o" hidden><p id="s"></p><p id="n"></p></div>
+<div class="c" id="l"></div>
+<script>
+const T=[
+ ["<strong>الإنترنت يعمل؟</strong>","https://www.google.com/generate_204",0],
+ ["<strong>موقعك الآن</strong> (GitHub)","https://ahmed-aistudio.github.io/favicon-32.png",0],
+ ["<strong>موقعك</strong> (الرابط المجاني في Cloudflare)","https://portfolio.ahmed-aistudio.workers.dev/favicon-32.png",0],
+ ["<strong>نطاق خاص على Cloudflare</strong> ١","https://hono.dev/favicon.ico",1],
+ ["<strong>نطاق خاص على Cloudflare</strong> ٢","https://unpkg.com/favicon.ico",1],
+ ["<strong>نطاق خاص على Cloudflare</strong> ٣","https://www.chess.com/favicon.ico",1],
+ ["Cloudflare Pages المجاني","https://example.pages.dev/",2],
+ ["GitLab المجاني","https://graphviz.gitlab.io/",2],
+ ["Google Firebase المجاني","https://example.web.app/",2],
+ ["Google Sites","https://sites.google.com/new",2],
+ ["Netlify المجاني","https://example.netlify.app/",2],
+ ["Vercel المجاني","https://example.vercel.app/",2],
+ ["Render المجاني","https://example.onrender.com/",2],
+ ["Surge المجاني","https://example.surge.sh/",2]
+];
+const $=i=>document.getElementById(i),L=$("l");
+L.innerHTML=T.map((t,k)=>`<div class="r" id="r${k}"><b>${t[0]}</b><i>لم يبدأ</i></div>`).join("");
+async function one(k){
+  const e=$("r"+k),i=e.lastChild;e.className="r";i.textContent="…";let best=0;
+  for(let n=0;n<2&&!best;n++){
+    const c=new AbortController(),t=setTimeout(()=>c.abort(),11000),s=performance.now();
+    try{await fetch(T[k][1]+(T[k][1].includes("?")?"&":"?")+"t="+Date.now(),{mode:"no-cors",cache:"no-store",credentials:"omit",referrerPolicy:"no-referrer",signal:c.signal});best=(performance.now()-s)/1000||.01}catch(x){}
+    clearTimeout(t);
+  }
+  e.className="r "+(best?"ok":"no");i.textContent=best?"يفتح "+best.toFixed(1)+" ث":"لا يفتح";return best;
+}
+$("go").onclick=async()=>{
+  const b=$("go"),o=$("o");b.disabled=true;b.textContent="أفحص الآن…";o.hidden=true;o.className="c";
+  const r=new Array(T.length).fill(0);let q=T.map((_,k)=>k);
+  await Promise.all([0,1,2,3].map(async()=>{while(q.length){const k=q.shift();r[k]=await one(k)}}));
+  b.disabled=false;b.textContent="أعد الفحص";o.hidden=false;
+  const cf=T.map((t,k)=>t[2]===1&&r[k]).filter(Boolean).length,fr=T.map((t,k)=>t[2]===2&&r[k]?t[0]:0).filter(Boolean);
+  if(!r[0]){$("s").textContent="الإنترنت غير متصل";$("n").textContent="تأكد من الشبكة ثم أعد الفحص."}
+  else if(r[1]&&r[2]){o.className="c w";$("s").textContent="يبدو أن الـ VPN ما زال شغالاً";$("n").textContent="أطفئه ثم اضغط «أعد الفحص». وإذا كان مطفأً فعلاً، أرسل لقطة الشاشة كما هي."}
+  else{$("s").textContent=cf===3?"النطاق الخاص على Cloudflare يفتح عندك":cf?"النطاق الخاص على Cloudflare يفتح أحياناً ("+cf+" من 3)":"النطاق الخاص على Cloudflare لا يفتح عندك";$("n").textContent=(fr.length?"والمجاني الذي يفتح: "+fr.join("، ")+". ":"ولا يفتح أي رابط مجاني. ")+"أرسل لقطة الشاشة الآن."}
+  o.scrollIntoView({behavior:"smooth",block:"start"});
+};
+</script>
+</body>
+</html>
