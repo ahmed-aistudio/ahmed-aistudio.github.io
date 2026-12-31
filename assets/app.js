@@ -11,6 +11,8 @@ const U={
   hkEnd:(n,a,f)=>f?`<b>${n}</b> من ${a}. الصورة الاحترافية كل مرة`:`<b>${n}</b> من ${a} للصورة الاحترافية`,hkEndS:t=>`متوسط قرارك ${t} ثانية، ولم تسأل عن السعر ولا الجودة. هكذا يختار عملاؤك كل يوم.`,hkEndM:"المنتجات نفسها في كل مرة. الصورة وحدها كانت تغيّر قرارك.",
   stA:"صورة جوال عادية",stAs:"بدون استوديو، وبدون إضاءة، وبدون مصوّر.",stB:"نفس المنتج.\nعالم آخر.",stBs:"لم يُصوَّر من جديد. هذه صورة الجوال نفسها بعد أن عملت عليها.",hold:"اضغط مطولاً لترى الأصل",go:"انزل وشاهد ما يحدث",stL1:"صورة الجوال الأصلية",stL2:"بعد العمل عليها",
   wlT:"زر واحد يغيّر المشروع كله",wlS:"كل هذه الصور التُقطت بالجوال. اضغط الزر، وشاهدها تتغير واحدة بعد الأخرى.",wlC:"اضغط أي منتج لتقارنه وحده، على راحتك",drag:"اسحب الخط يميناً ويساراً",snd1:"شغّل الموسيقى",snd0:"كتم",wl1:"صور الجوال",wl2:"بعد العمل عليها",
+  wdT:"منتج واحد. وكل صورة تقول شيئاً آخر.",wdS:"المنتج لم يتغير، العالم حوله هو الذي تغيّر. اضغط الصورة، ولاحظ كيف يتغير إحساسك به.",wdE:"العميل يرى",wdN:"العالم التالي",wdC:"قارنها بصورة الجوال",pause:"إيقاف التبديل",resume:"تشغيل التبديل",
+  scT:"والآن العكس: المكان ثابت، والمنتج يتبدل",scS:"المكان نفسه والضوء نفسه لكل قطعة، فيبدو المتجر كله علامة واحدة. اضغط الصورة لتبدّلها.",scN:"القطعة التالية",cpT:"ومن الصورة إلى الحملة",loT:"والشعار يُخاط أمامك",loB:"أريد شعاراً لعلامتي",loR:"أعد الخياطة",
   srcT:"كل شيء بدأ بهذه الصور",srcS:"صور جوال عادية، في يد عادية. أرسل لي مثلها لمنتجك، وأريك ما الذي يمكن أن يصير إليه.",srcB:"أرسل صور منتجي",filmT:"ثم جعلتها تتحرك",adsT:"ثم صارت حملة كاملة",
   phone:"صورة الجوال الأصلية",empty:"تُضاف الأعمال قريباً.",prevR:"السابق",nextR:"التالي",
   msg:{hook:"السلام عليكم أحمد، جرّبت سؤال «أيّهما تشتري؟» في موقعك واخترت الصورة الاحترافية. أريد صوراً مثلها لمنتجي.",general:"السلام عليكم أحمد، شفت موقعك وعندي سؤال.",ad:"السلام عليكم أحمد، عندي منتج وأريد له صوراً وإعلاناً بالذكاء الاصطناعي.",brand:"السلام عليكم أحمد، أريد هوية بصرية وشعاراً لعلامتي.",edit:"السلام عليكم أحمد، عندي فيديو وأريد له مونتاج.",
@@ -26,6 +28,8 @@ const U={
   hkEnd:(n,a,f)=>f?`<b>${n}</b> out of ${a}. The professional photo every time`:`<b>${n}</b> out of ${a} for the professional photo`,hkEndS:t=>`${t} seconds on average, and you never asked about price or quality. This is how your customers choose every day.`,hkEndM:"The same products every time. Only the picture was changing your mind.",
   stA:"An ordinary phone photo",stAs:"No studio. No lighting. No photographer.",stB:"Same product.\nAnother world.",stBs:"It was never photographed again. This is the same phone photo after I worked on it.",hold:"Press and hold to see the original",go:"Scroll and watch what happens",stL1:"Original phone photo",stL2:"After my work",
   wlT:"One switch changes the whole project",wlS:"Every one of these was taken on a phone. Flip the switch and watch them change one by one.",wlC:"Tap any product to compare it on its own, at your own pace",drag:"Drag the line left and right",snd1:"Play the music",snd0:"Mute",wl1:"Phone photos",wl2:"After my work",
+  wdT:"One product. Every picture says something else.",wdS:"The product never changed, only the world around it. Tap the picture and notice how your feeling about it changes.",wdE:"Customers see",wdN:"Next world",wdC:"Compare with the phone photo",pause:"Pause",resume:"Play",
+  scT:"Now the other way round: the place stays, the product changes",scS:"The same place and the same light for every piece, so the whole shop looks like one brand. Tap the picture to swap it.",scN:"Next piece",cpT:"From a picture to a campaign",loT:"And the logo is stitched in front of you",loB:"I want a logo for my brand",loR:"Stitch it again",
   srcT:"It all started with these photos",srcS:"Ordinary phone photos, in an ordinary hand. Send me yours, and I will show you what your product can become.",srcB:"Send my product photos",filmT:"Then I made it move",adsT:"Then it became a campaign",
   phone:"Original phone photo",empty:"Work is being added soon.",prevR:"Previous",nextR:"Next",
   msg:{hook:"Hi Ahmed, I tried “Which one would you buy?” on your website and chose the professional photo. I would like photos like that for my product.",general:"Hi Ahmed, I saw your website and have a question.",ad:"Hi Ahmed, I have a product and would like AI photos and an ad for it.",brand:"Hi Ahmed, I would like a brand identity and logo.",edit:"Hi Ahmed, I have a video that needs editing.",
@@ -45,6 +49,7 @@ const ICON={snd:'<svg width="18" height="18" viewBox="0 0 24 24" fill="none" str
  lnk:'<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 13a5 5 0 0 0 7.5.5l3-3a5 5 0 0 0-7-7l-1.7 1.7"/><path d="M14 11a5 5 0 0 0-7.5-.5l-3 3a5 5 0 0 0 7 7l1.7-1.7"/></svg>',
  hand:'<svg viewBox="0 0 24 24" fill="#fff" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8.5 13.2V4.6a1.6 1.6 0 0 1 3.2 0v5.6l5 .9c1.5.3 2.5 1.6 2.3 3.1l-.6 4.3a3.3 3.3 0 0 1-3.3 2.9h-3.4c-1.1 0-2.1-.5-2.8-1.4l-3.8-5a1.5 1.5 0 0 1 2.2-2z"/></svg>',
  cmp:'<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v16M8.5 8.5 5 12l3.5 3.5M15.5 8.5 19 12l-3.5 3.5"/></svg>',
+ pau:'<svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path class="a" d="M7 5h4v14H7zM13 5h4v14h-4z"/><path class="b" d="M8 5v14l11-7z"/></svg>',
  play:'<svg width="26" height="26" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>'};
 let S={},W=[],BN="";
 const chs=$("chs");
@@ -62,12 +67,16 @@ function wire(){
   const m=$("mail");if(m){const e=String(S.email||"");if(/^[^@\s]+@[^@\s]+$/.test(e)){m.textContent=e;m.href="mailto:"+e;m.hidden=false}else m.hidden=true}
 }
 
+const pics=a=>(a||[]).filter(x=>x&&x.image);
 /* slides: everything a project shows, in order */
 function slides(w){
   const a=[];
   if(w.video)a.push({t:"video",src:P(w.video),poster:w.poster?P(w.poster):"",cap:U.film});
+  const wd=pics(w.worlds);if(wd.length>1)wd.slice(1).forEach(x=>a.push({t:"img",src:P(x.image),before:P(wd[0].image),cap:txt(x,"name")||nm(w),in:1}));
+  pics(w.scene).forEach(x=>a.push({t:"img",src:P(x.image),cap:txt(x,"name")||nm(w),before:"",in:2}));
   if(w.cover)a.push({t:"img",src:P(w.cover),cap:txt(w,"cover_caption")||nm(w),before:w.before?P(w.before):""});
   (w.gallery||[]).forEach(g=>{if(g&&g.video)a.push({t:"video",src:P(g.video),poster:g.image?P(g.image):"",cap:txt(g,"caption")||U.film});else if(g&&g.image)a.push({t:"img",src:P(g.image),cap:txt(g,"caption")||nm(w),text:txt(g,"text"),before:g.before?P(g.before):""})});
+  if(w.logo&&w.logo.card)a.push({t:"img",src:P(w.logo.card),cap:U.brand,before:"",in:3});
   const y=String(w.youtube||"").match(/(?:youtu\.be\/|v=|shorts\/|embed\/)([\w-]{11})/);
   if(y)a.push({t:"yt",id:y[1],cap:U.film,src:"https://i.ytimg.com/vi/"+y[1]+"/hqdefault.jpg"});
   return a;
@@ -158,6 +167,48 @@ function bindStage(el){
   h.addEventListener("keydown",e=>{if(e.key===" "||e.key==="Enter"){e.preventDefault();hold(true)}});h.addEventListener("keyup",()=>hold(false));
   h.addEventListener("contextmenu",e=>e.preventDefault());
 }
+/* worlds: the product holds still, the world around it changes; then the place holds still and the product changes */
+const swapHTML=(a,c,n,x)=>`<div class="sw ${c}"><span class="sw-r" aria-hidden="true"></span>${a.map((p,k)=>`<img src="${esc(P(p.image))}" alt="${esc(txt(p,"name"))}" loading="lazy"${k?"":' style="z-index:1"'}>`).join("")}<button class="sw-n" type="button" aria-label="${n}"></button>${x||""}<button class="ib3 sw-p" type="button" aria-pressed="false" aria-label="${U.pause}" title="${U.pause}">${ICON.pau}</button></div>`;
+const thumb=(p,k)=>`<button type="button" data-w="${k}" aria-pressed="${!k}"><img src="${esc(P(p.image))}" alt="" loading="lazy"><span><b>${esc(txt(p,"name"))}</b>${txt(p,"note")?`<em>${esc(txt(p,"note"))}</em>`:""}</span></button>`;
+function worldsHTML(w,s,i){
+  const wd=pics(w.worlds),sc=pics(w.scene),t=nm(w),g=s.filter(x=>!x.in),pr=g.filter(x=>x.before),lead=g.filter(x=>!x.before),cell=x=>tileHTML(x,s.indexOf(x),0),lo=w.logo;
+  const top=lead.slice(0,2),bot=[...pr,...lead.slice(2)];
+  return`<section class="wd" style="--wc:${esc(wd[0].color||"#0b1220")}"><div class="wd-g">
+    <div class="wd-t"><h4>${esc(txt(w,"worlds_title")||U.wdT)}</h4><p>${U.wdS}</p></div>
+    ${swapHTML(wd,"iris",U.wdN,`<span class="wd-q" aria-live="polite"><small>${esc(txt(w,"worlds_who")||U.wdE)}</small><b>${esc(txt(wd[0],"note"))}</b></span><button class="wd-c" type="button" data-k="0" hidden>${ICON.cmp}<span>${U.wdC}</span></button>`)}
+    <div class="wd-l" role="group">${wd.map(thumb).join("")}</div></div></section>
+  ${sc.length>1?`<section class="sc"><div class="sc-h"><h4>${U.scT}</h4><p>${U.scS}</p></div>${swapHTML(sc,"fade",U.scN)}<div class="sc-l" role="group">${sc.map(thumb).join("")}</div></section>`:""}
+  ${g.length?`<h4 class="sh">${U.cpT}</h4>${top.length?`<div class="sg mix cp">${top.map(cell).join("")}</div>`:""}${bot.length?`<div class="sg n${Math.min(bot.length,4)} cp">${bot.map(cell).join("")}</div>`:""}`:""}
+  ${lo&&lo.mark&&lo.frame?`<div class="lo"><button class="lo-c" type="button" aria-label="${U.loR}" title="${U.loR}"><svg viewBox="0 0 1500 1006" role="img" aria-label="${esc(t)}"><defs><mask id="lm${i}" maskUnits="userSpaceOnUse" x="0" y="0" width="1500" height="1006"><path d="M742 21H1464V972H20V21H742" fill="none" stroke="#fff" stroke-width="44" pathLength="100" stroke-dasharray="100" stroke-dashoffset="100"><animate attributeName="stroke-dashoffset" from="100" to="0" dur="4.6s" begin="indefinite" fill="freeze"/></path></mask></defs><image href="${esc(P(lo.mark))}" width="1500" height="1006"/><g mask="url(#lm${i})"><image href="${esc(P(lo.frame))}" width="1500" height="1006"/></g><g class="lo-n"><path d="M74 0C40 6-20 9-64 7a7 7 0 0 1 0-14C-20-9 40-6 74 0Z" fill="#58391f"/><path d="M-60 0h26" stroke="#fff" stroke-width="5" stroke-linecap="round"/><animateMotion path="M742 21H1464V972H20V21H742" dur="4.6s" begin="indefinite" fill="freeze" rotate="auto"/></g></svg>${lo.card?`<img src="${esc(P(lo.card))}" alt="" loading="lazy">`:""}</button><div class="lo-t"><h4>${U.loT}</h4><p>${esc(txt(lo,"text"))}</p><a class="btn btn-blue" data-msg="brand" href="#contact">${U.loB}</a></div></div>`:""}`;
+}
+function bindSwap(st,list,data,ms){
+  const im=[...st.querySelectorAll(":scope>img")],b=[...list.querySelectorAll("[data-w]")],ring=st.querySelector(".sw-r"),pb=st.querySelector(".sw-p"),q=st.querySelector(".wd-q b"),qs=st.querySelector(".wd-q"),cb=st.querySelector(".wd-c"),wd=st.closest(".wd"),iris=st.classList.contains("iris");
+  let cur=0,z=1,vis=false,auto=!RM,tm=0;
+  const mark=()=>{b.forEach((x,k)=>{x.setAttribute("aria-pressed",String(k===cur));x.classList.toggle("run",auto&&vis&&k===cur)})};
+  const plan=()=>{clearTimeout(tm);mark();if(auto&&vis)tm=setTimeout(()=>{const n=(cur+1)%im.length;if(document.hidden||lb.classList.contains("on")||!im[n].complete)plan();else go(n)},ms)};
+  function go(n,x,y){
+    if(n===cur)return;cur=n;const m=im[n],at=` at ${x??53}% ${y??58}%`;z++;ring.style.zIndex=m.style.zIndex=z;
+    if(RM||!m.animate){}
+    else if(iris){const k=[{clipPath:"circle(0%"+at+")"},{clipPath:"circle(135%"+at+")"}],e="cubic-bezier(.55,0,.25,1)";ring.style.visibility="visible";ring.animate(k,{duration:1000,easing:e}).onfinish=()=>{ring.style.visibility="hidden"};m.animate(k,{duration:1000,easing:e,delay:28,fill:"backwards"})}
+    else m.animate([{opacity:0},{opacity:1}],{duration:480,easing:"ease-in-out"});
+    if(wd&&data[n].color)wd.style.setProperty("--wc",data[n].color);
+    if(q){qs.classList.add("sw-o");setTimeout(()=>{q.textContent=txt(data[cur],"note");qs.classList.remove("sw-o")},RM?0:380)}
+    if(cb){cb.hidden=!n;cb.dataset.k=Math.max(0,n-1)}
+    plan();
+  }
+  const stop=v=>{auto=!v;pb.setAttribute("aria-pressed",String(v));pb.setAttribute("aria-label",v?U.resume:U.pause);pb.title=v?U.resume:U.pause;plan()};
+  if(RM){auto=false;pb.hidden=true}
+  st.querySelector(".sw-n").addEventListener("click",e=>{stop(true);const r=st.getBoundingClientRect(),k=e.detail>0;go((cur+1)%im.length,k?(e.clientX-r.left)/r.width*100:null,k?(e.clientY-r.top)/r.height*100:null)});
+  b.forEach((x,k)=>x.addEventListener("click",()=>{stop(true);go(k)}));
+  pb.addEventListener("click",()=>stop(auto));if(cb)cb.addEventListener("click",()=>stop(true));
+  new IntersectionObserver(e=>{vis=e[0].isIntersecting;plan()},{threshold:.5}).observe(st);
+}
+function bindLogo(el){
+  const c=el.querySelector(".lo-c"),an=[...c.querySelectorAll("animate,animateMotion")];let h=0;
+  const run=()=>{clearTimeout(h);c.classList.remove("done");c.classList.add("go");an.forEach(a=>a.beginElement());h=setTimeout(()=>c.classList.add("done"),4700)};
+  if(RM||!an[0]||!an[0].beginElement){c.classList.add("done");return}
+  c.addEventListener("click",run);new IntersectionObserver((e,o)=>{if(e[0].isIntersecting){o.disconnect();run()}},{threshold:.55}).observe(c);
+}
 function chapter(w,i){
   const s=slides(w),id=slug(w),n=String(i+1).padStart(2,"0"),main=s[0];
   if(!main)return"";
@@ -173,7 +224,7 @@ function chapter(w,i){
     <div class="ch-t"><p class="ch-k">${k}</p><h3>${esc(nm(w))}</h3><p class="ch-s">${esc(txt(w,"summary"))}</p>${d.length?`<ul class="ch-d">${d.map(x=>`<li>${esc(x)}</li>`).join("")}</ul>`:""}</div>
     <div class="ch-a"><a class="btn btn-blue" data-msg="work" data-arg="${esc(nm(w))}" href="#contact">${U.want}</a><div class="ch-a2"><button class="btn btn-line" type="button" data-k="0">${U.all(nImg)}</button><button class="ib2 cp" type="button" aria-label="${U.link}" title="${U.link}">${ICON.lnk}</button></div></div>
   </header>
-  ${w.stage&&w.stage.after&&w.stage.before?storyHTML(w,s)+"</article>":w.layout==="wall"?wallHTML(w,s)+"</article>":`<div class="mos m${Math.min(tiles.length,cap)}">${mainHTML(main,w)}${tiles.map((t,j)=>tileHTML(t,j+1,j===tiles.length-1?more:0)).join("")}</div>
+  ${pics(w.worlds).length>1?worldsHTML(w,s,i)+"</article>":w.stage&&w.stage.after&&w.stage.before?storyHTML(w,s)+"</article>":w.layout==="wall"?wallHTML(w,s)+"</article>":`<div class="mos m${Math.min(tiles.length,cap)}">${mainHTML(main,w)}${tiles.map((t,j)=>tileHTML(t,j+1,j===tiles.length-1?more:0)).join("")}</div>
   ${rail.length?`<div class="rail-h"><b>${U.pairs(rail.length)}</b><span>${U.pairsH}</span><span class="rn"><button class="ib2" type="button" data-r="-1" aria-label="${U.prevR}">‹</button><button class="ib2" type="button" data-r="1" aria-label="${U.nextR}">›</button></span></div><div class="rail">${rail.map(x=>`<figure class="rc">${cmpHTML(x,x.cap)}<figcaption><span>${esc(x.cap)}</span><button class="ib3" type="button" data-k="${s.indexOf(x)}" aria-label="${U.open}">${ICON.exp}</button></figcaption></figure>`).join("")}</div>`:""}
 </article>`}`;
 }
@@ -194,6 +245,8 @@ function render(){
   chs.innerHTML=W.map(chapter).join("");
   $("idx").innerHTML=W.map((w,i)=>`<a href="#${esc(slug(w))}"><b dir="ltr">${String(i+1).padStart(2,"0")}</b>${esc(nm(w))}</a>`).join("");
   chs.querySelectorAll(".sx").forEach(bindStage);chs.querySelectorAll(".wl").forEach(bindWall);
+  chs.querySelectorAll(".wd").forEach(x=>{const w=W[+x.closest(".ch").dataset.i];bindSwap(x.querySelector(".sw"),x.querySelector(".wd-l"),pics(w.worlds),3000)});
+  chs.querySelectorAll(".sc").forEach(x=>{const w=W[+x.closest(".ch").dataset.i];bindSwap(x.querySelector(".sw"),x.querySelector(".sc-l"),pics(w.scene),2200)});chs.querySelectorAll(".lo").forEach(bindLogo);
   chs.querySelectorAll(".cmp").forEach(bindCmp);
   chs.querySelectorAll(".cmp.reveal").forEach(c=>rio.observe(c));
   chs.querySelectorAll(".vid video").forEach(v=>{if(!RM)vio.observe(v)});

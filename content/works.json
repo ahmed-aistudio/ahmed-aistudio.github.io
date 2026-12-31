@@ -229,50 +229,119 @@
     },
     {
       "title": "سيدتي",
-      "category": [
-        "brand"
-      ],
-      "summary_ar": "علامة حقائب مصنوعة يدوياً شعارها «أناقة تشبهكِ»: صممت الشعار والهوية، وحوّلت صور المنتجات إلى صور إعلانية فاخرة، وصممت إعلانات العروض.",
-      "summary_en": "A handmade handbag brand whose motto is “Elegance that looks like you”: logo and identity, luxury product photography and promotional ads.",
-      "cover": "/uploads/sayyidati-tote.webp",
-      "cover_caption_ar": "حقيبة على الرخام",
-      "cover_caption_en": "Tote on marble",
-      "gallery": [
-        {
-          "image": "/uploads/sayyidati-macro.webp",
-          "caption_ar": "تفاصيل الخياطة اليدوية",
-          "caption_en": "Hand-stitching detail"
-        },
-        {
-          "image": "/uploads/sayyidati-campaign.webp",
-          "caption_ar": "صورة الحملة",
-          "caption_en": "Campaign shot"
-        },
-        {
-          "image": "/uploads/sayyidati-silk.webp",
-          "caption_ar": "على الحرير الأبيض",
-          "caption_en": "On white silk"
-        },
-        {
-          "image": "/uploads/sayyidati-crossbody.webp",
-          "caption_ar": "مجموعة حقائب الكتف",
-          "caption_en": "Crossbody collection"
-        },
-        {
-          "image": "/uploads/sayyidati-offer.webp",
-          "caption_ar": "إعلان عرض خاص",
-          "caption_en": "Special offer ad"
-        }
-      ],
-      "before": "",
-      "video": "",
-      "youtube": "",
       "title_en": "Sayyidati",
       "slug": "sayyidati",
+      "category": [
+        "ads",
+        "brand"
+      ],
       "kind": "real",
       "layout": "",
-      "deliverables_ar": "شعار وهوية بصرية، صور منتجات فاخرة، إعلانات عروض",
-      "deliverables_en": "Logo and identity, luxury product photos, offer ads"
+      "summary_ar": "علامة حقائب تُصنع باليد، غرزة بعد غرزة. صممت لها الشعار، وأخذت صور الجوال ووضعت كل حقيبة في العالم الذي تستحقه.",
+      "summary_en": "A brand of handbags made by hand, stitch by stitch. I designed its logo, took the phone photos and put every bag in the world it deserves.",
+      "deliverables_ar": "شعار وهوية بصرية، صور منتجات، صور حملة، بطاقة العلامة",
+      "deliverables_en": "Logo and identity, product photos, campaign images, brand card",
+      "video": "",
+      "poster": "",
+      "cover": "/uploads/sy-corridor.webp",
+      "before": "",
+      "cover_caption_ar": "صورة الحملة",
+      "cover_caption_en": "Campaign shot",
+      "worlds_title_ar": "حقيبة واحدة. وكل صورة تقول شيئاً آخر.",
+      "worlds_title_en": "One bag. Every picture says something else.",
+      "worlds_who_ar": "العميلة ترى",
+      "worlds_who_en": "She sees",
+      "worlds": [
+        {
+          "image": "/uploads/sy-world-home.webp",
+          "name_ar": "صورة الجوال",
+          "name_en": "Phone photo",
+          "note_ar": "حقيبة فوق بطانية",
+          "note_en": "a bag on a blanket",
+          "color": "#0b2145"
+        },
+        {
+          "image": "/uploads/sy-world-studio.webp",
+          "name_ar": "الاستوديو",
+          "name_en": "Studio",
+          "note_ar": "منتجاً يستحق الثقة",
+          "note_en": "a product she can trust",
+          "color": "#4b3a2d"
+        },
+        {
+          "image": "/uploads/sy-world-marble.webp",
+          "name_ar": "صباح الرخام",
+          "name_en": "Marble morning",
+          "note_ar": "أسلوب حياة تتمناه",
+          "note_en": "a life she wants",
+          "color": "#57514a"
+        },
+        {
+          "image": "/uploads/sy-world-store.webp",
+          "name_ar": "المتجر الفاخر",
+          "name_en": "Luxury store",
+          "note_ar": "قيمة أعلى من السعر",
+          "note_en": "value beyond the price",
+          "color": "#3a2213"
+        },
+        {
+          "image": "/uploads/sy-world-worn.webp",
+          "name_ar": "على كتفها",
+          "name_en": "On her shoulder",
+          "note_ar": "نفسها وهي تحملها",
+          "note_en": "herself carrying it",
+          "color": "#1c120e"
+        }
+      ],
+      "scene": [
+        {
+          "image": "/uploads/sy-marble-1.webp",
+          "name_ar": "حقيبة المربعات",
+          "name_en": "Patchwork bag"
+        },
+        {
+          "image": "/uploads/sy-marble-2.webp",
+          "name_ar": "حقيبة الكتف",
+          "name_en": "Shoulder bag"
+        },
+        {
+          "image": "/uploads/sy-marble-3.webp",
+          "name_ar": "الحقيبة المخططة",
+          "name_en": "Striped tote"
+        }
+      ],
+      "logo": {
+        "mark": "/uploads/sy-logo.webp",
+        "frame": "/uploads/sy-logo-frame.webp",
+        "card": "/uploads/sy-logo-card.webp",
+        "text_ar": "حقيبة وإبرة وخيط. تعرف أن القطعة صُنعت باليد قبل أن تقرأ الاسم، ثم ينتقل الشعار إلى بطاقة بملمس الشمواه.",
+        "text_en": "A bag, a needle and a thread. You know the piece is handmade before you read the name. Then the logo moves onto a suede-textured card."
+      },
+      "gallery": [
+        {
+          "image": "/uploads/sy-stitch.webp",
+          "caption_ar": "الغرزة عن قرب",
+          "caption_en": "The stitch up close"
+        },
+        {
+          "image": "/uploads/sy-crossbody.webp",
+          "before": "/uploads/sy-crossbody-before.webp",
+          "caption_ar": "ثلاث حقائب جاهزة للمتجر",
+          "caption_en": "Three bags, shop-ready"
+        },
+        {
+          "image": "/uploads/sy-tote.webp",
+          "before": "/uploads/sy-tote-before.webp",
+          "caption_ar": "من سجادة البيت إلى الحرير",
+          "caption_en": "From the carpet at home to silk"
+        },
+        {
+          "image": "/uploads/sy-sun.webp",
+          "caption_ar": "تحت شمس العصر",
+          "caption_en": "In the afternoon sun"
+        }
+      ],
+      "youtube": ""
     },
     {
       "title": "LAVORO",
