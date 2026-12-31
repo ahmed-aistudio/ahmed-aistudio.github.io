@@ -5,20 +5,30 @@ const U={
  ar:{ads:"إعلانات بالذكاء الاصطناعي",brand:"هوية بصرية",edit:"مونتاج",real:"مشروع حقيقي",product:"منتج حقيقي",concept:"مشروع تصوري",before:"قبل",after:"بعد",
   all:n=>"شاهد كل الصور ("+n+")",want:"أريد مثل هذا لمنتجي",link:"نسخ رابط المشروع",copied:"نُسخ رابط المشروع، أرسله لمن تريد.",
   pairs:n=>n+" مقارنات أخرى قبل وبعد",pairsH:"اسحب الخط في كل صورة لترى الفرق",soundOn:"تشغيل الصوت",soundOff:"كتم الصوت",film:"الفيلم الإعلاني",open:"عرض بالحجم الكامل",
+  hkQ:["أيّهما تشتري؟","وأيّهما تشتهي؟","وأيّهما تلبس؟"],hkFast:t=>`قررت خلال <b>${t}</b> ثانية`,hkSlow:"أخذت وقتك، ومع ذلك اخترتها",hkPhone:"اخترت صورة الجوال!",
+  hkWhy:["وعميلك يقرر بهذه السرعة أيضاً. المنتج نفسه في الصورتين، والصورة وحدها تغيّرت.","مرة ثانية: المنتج نفسه، والصورة هي التي أقنعتك."],hkPhoneS:"ذوقك مختلف! المنتج نفسه في الصورتين. جرّب المنتج التالي.",
+  hkSame:"المنتج نفسه بصورة الجوال",hkWa:"أريد أن يختار العملاء منتجي",hkNext:"جرّب منتجاً آخر",hkAgain:"أعد التجربة",
+  hkEnd:(n,a,f)=>f?`<b>${n}</b> من ${a}. الصورة الاحترافية كل مرة`:`<b>${n}</b> من ${a} للصورة الاحترافية`,hkEndS:t=>`متوسط قرارك ${t} ثانية، ولم تسأل عن السعر ولا الجودة. هكذا يختار عملاؤك كل يوم.`,hkEndM:"المنتجات نفسها في كل مرة. الصورة وحدها كانت تغيّر قرارك.",
   stA:"صورة جوال عادية",stAs:"بدون استوديو، وبدون إضاءة، وبدون مصوّر.",stB:"نفس المنتج.\nعالم آخر.",stBs:"لم يُصوَّر من جديد. هذه صورة الجوال نفسها بعد أن عملت عليها.",hold:"اضغط مطولاً لترى الأصل",go:"انزل وشاهد ما يحدث",stL1:"صورة الجوال الأصلية",stL2:"بعد العمل عليها",
+  wlT:"زر واحد يغيّر المشروع كله",wlS:"كل هذه الصور التُقطت بالجوال. اضغط الزر وشاهد ما يحدث، ثم اضغط أي صورة لتقارنها بنفسك.",wl1:"صور الجوال",wl2:"بعد العمل عليها",
   srcT:"كل شيء بدأ بهذه الصور",srcS:"صور جوال عادية، في يد عادية. أرسل لي مثلها لمنتجك، وأريك ما الذي يمكن أن يصير إليه.",srcB:"أرسل صور منتجي",filmT:"ثم جعلتها تتحرك",adsT:"ثم صارت حملة كاملة",
-  forming:"يتكوّن الآن",done:"اكتمل",phone:"صورة الجوال الأصلية",empty:"تُضاف الأعمال قريباً.",prevR:"السابق",nextR:"التالي",
-  msg:{general:"السلام عليكم أحمد، شفت موقعك وعندي سؤال.",ad:"السلام عليكم أحمد، عندي منتج وأريد له صوراً وإعلاناً بالذكاء الاصطناعي.",brand:"السلام عليكم أحمد، أريد هوية بصرية وشعاراً لعلامتي.",edit:"السلام عليكم أحمد، عندي فيديو وأريد له مونتاج.",
+  phone:"صورة الجوال الأصلية",empty:"تُضاف الأعمال قريباً.",prevR:"السابق",nextR:"التالي",
+  msg:{hook:"السلام عليكم أحمد، جرّبت سؤال «أيّهما تشتري؟» في موقعك واخترت الصورة الاحترافية. أريد صوراً مثلها لمنتجي.",general:"السلام عليكم أحمد، شفت موقعك وعندي سؤال.",ad:"السلام عليكم أحمد، عندي منتج وأريد له صوراً وإعلاناً بالذكاء الاصطناعي.",brand:"السلام عليكم أحمد، أريد هوية بصرية وشعاراً لعلامتي.",edit:"السلام عليكم أحمد، عندي فيديو وأريد له مونتاج.",
    work:t=>"السلام عليكم أحمد، شفت مشروع «"+t+"» في موقعك، وأريد عملاً بنفس المستوى لمنتجي.",
    name:n=>"السلام عليكم أحمد، اسم علامتي «"+n+"». جرّبته في موقعك، وأريد صوراً وإعلانات احترافية لمنتجاتي.",
    tag:n=>" (اسم علامتي: «"+n+"»)"}},
  en:{ads:"AI ads",brand:"Brand identity",edit:"Editing",real:"Real project",product:"Real product",concept:"Concept project",before:"Before",after:"After",
   all:n=>"See all "+n+" pictures",want:"I want this for my product",link:"Copy project link",copied:"Project link copied. Send it to anyone.",
   pairs:n=>n+" more before & after",pairsH:"Drag the line on each picture to see the difference",soundOn:"Turn sound on",soundOff:"Mute",film:"Ad film",open:"View full size",
+  hkQ:["Which one would you buy?","Which one would you eat?","Which one would you wear?"],hkFast:t=>`You decided in <b>${t}</b> seconds`,hkSlow:"You took your time, and still chose it",hkPhone:"You chose the phone photo!",
+  hkWhy:["Your customers decide this fast too. It is the same product in both; only the picture changed.","Again: same product. The picture is what convinced you."],hkPhoneS:"You have a different eye! It is the same product in both. Try the next one.",
+  hkSame:"The same product, phone photo",hkWa:"I want customers to choose mine",hkNext:"Try another product",hkAgain:"Play again",
+  hkEnd:(n,a,f)=>f?`<b>${n}</b> out of ${a}. The professional photo every time`:`<b>${n}</b> out of ${a} for the professional photo`,hkEndS:t=>`${t} seconds on average, and you never asked about price or quality. This is how your customers choose every day.`,hkEndM:"The same products every time. Only the picture was changing your mind.",
   stA:"An ordinary phone photo",stAs:"No studio. No lighting. No photographer.",stB:"Same product.\nAnother world.",stBs:"It was never photographed again. This is the same phone photo after I worked on it.",hold:"Press and hold to see the original",go:"Scroll and watch what happens",stL1:"Original phone photo",stL2:"After my work",
+  wlT:"One switch changes the whole project",wlS:"Every one of these was taken on a phone. Flip the switch and watch, then tap any picture to compare it yourself.",wl1:"Phone photos",wl2:"After my work",
   srcT:"It all started with these photos",srcS:"Ordinary phone photos, in an ordinary hand. Send me yours, and I will show you what your product can become.",srcB:"Send my product photos",filmT:"Then I made it move",adsT:"Then it became a campaign",
-  forming:"Forming now",done:"Complete",phone:"Original phone photo",empty:"Work is being added soon.",prevR:"Previous",nextR:"Next",
-  msg:{general:"Hi Ahmed, I saw your website and have a question.",ad:"Hi Ahmed, I have a product and would like AI photos and an ad for it.",brand:"Hi Ahmed, I would like a brand identity and logo.",edit:"Hi Ahmed, I have a video that needs editing.",
+  phone:"Original phone photo",empty:"Work is being added soon.",prevR:"Previous",nextR:"Next",
+  msg:{hook:"Hi Ahmed, I tried “Which one would you buy?” on your website and chose the professional photo. I would like photos like that for my product.",general:"Hi Ahmed, I saw your website and have a question.",ad:"Hi Ahmed, I have a product and would like AI photos and an ad for it.",brand:"Hi Ahmed, I would like a brand identity and logo.",edit:"Hi Ahmed, I have a video that needs editing.",
    work:t=>"Hi Ahmed, I saw your “"+t+"” project on your website and want work at the same level for my product.",
    name:n=>"Hi Ahmed, my brand is called “"+n+"”. I tried it on your website and would like professional photos and ads for my products.",
    tag:n=>" (my brand: “"+n+"”)"}}
@@ -55,7 +65,7 @@ function slides(w){
   const a=[];
   if(w.video)a.push({t:"video",src:P(w.video),poster:w.poster?P(w.poster):"",cap:U.film});
   if(w.cover)a.push({t:"img",src:P(w.cover),cap:txt(w,"cover_caption")||nm(w),before:w.before?P(w.before):""});
-  (w.gallery||[]).forEach(g=>{if(g&&g.video)a.push({t:"video",src:P(g.video),poster:g.image?P(g.image):"",cap:txt(g,"caption")||U.film});else if(g&&g.image)a.push({t:"img",src:P(g.image),cap:txt(g,"caption")||nm(w),before:g.before?P(g.before):""})});
+  (w.gallery||[]).forEach(g=>{if(g&&g.video)a.push({t:"video",src:P(g.video),poster:g.image?P(g.image):"",cap:txt(g,"caption")||U.film});else if(g&&g.image)a.push({t:"img",src:P(g.image),cap:txt(g,"caption")||nm(w),text:txt(g,"text"),before:g.before?P(g.before):""})});
   const y=String(w.youtube||"").match(/(?:youtu\.be\/|v=|shorts\/|embed\/)([\w-]{11})/);
   if(y)a.push({t:"yt",id:y[1],cap:U.film,src:"https://i.ytimg.com/vi/"+y[1]+"/hqdefault.jpg"});
   return a;
@@ -72,6 +82,19 @@ function tileHTML(s,k,more){
   const inner=s.before?`<img src="${esc(s.src)}" alt="" loading="lazy"><img class="tb" src="${esc(s.before)}" alt="" loading="lazy"><span class="tl1">${U.before}</span><span class="tl2">${U.after}</span>`
    :`<img src="${esc(s.t==="video"?s.poster:s.src)}" alt="" loading="lazy">${s.t!=="img"?`<span class="pl">${ICON.play}</span>`:""}`;
   return`<button class="tl${s.before?" sp":""}" type="button" data-k="${k}" aria-label="${esc(s.cap)}">${inner}${more?`<span class="mo" dir="ltr">+${more}</span>`:""}</button>`;
+}
+/* wall: one switch flips every phone photo to the finished one */
+function wallHTML(w,s){
+  const p=s.filter(x=>x.before),o=s.filter(x=>!x.before&&x.t==="img"),t=esc(nm(w));
+  return`<div class="wl"><div class="wl-h"><div><h4>${U.wlT}</h4><p>${U.wlS}</p></div><button class="wl-s" type="button" role="switch" aria-checked="false" aria-label="${U.wl1} / ${U.wl2}"><span>${U.wl1}</span><i aria-hidden="true"></i><span>${U.wl2}</span></button></div>
+  <div class="wl-g">${p.map((x,n)=>`<button class="wt" type="button" data-k="${s.indexOf(x)}" style="--i:${n}" aria-label="${esc(x.cap)}"><span class="wf"><img src="${esc(x.before)}" alt="${t} — ${esc(x.cap)} — ${U.before}" loading="lazy"><img src="${esc(x.src)}" alt="${t} — ${esc(x.cap)} — ${U.after}" loading="lazy"></span><em>${esc(x.cap)}</em></button>`).join("")}</div></div>
+  ${o.map(x=>`<div class="mn"><button class="mn-i" type="button" data-k="${s.indexOf(x)}" aria-label="${esc(x.cap)}"><img src="${esc(x.src)}" alt="${t} — ${esc(x.cap)}" loading="lazy"></button><div><h4>${esc(x.cap)}</h4>${x.text?`<p>${esc(x.text)}</p>`:""}<a class="btn btn-blue" data-msg="work" data-arg="${t}" href="#contact">${U.want}</a></div></div>`).join("")}`;
+}
+function bindWall(el){
+  const s=el.querySelector(".wl-s");let used=false;
+  const set=v=>{s.setAttribute("aria-checked",String(v));el.classList.toggle("on",v)};
+  s.addEventListener("click",()=>{used=true;set(s.getAttribute("aria-checked")!=="true")});
+  new IntersectionObserver((e,o)=>{if(e[0].isIntersecting){o.disconnect();setTimeout(()=>{if(!used)set(true)},RM?0:1500)}},{threshold:innerWidth<700?.25:.6}).observe(el);
 }
 /* story: phone photo -> studio, then the film, then the campaign */
 function storyHTML(w,s){
@@ -135,7 +158,7 @@ function chapter(w,i){
     <div class="ch-t"><p class="ch-k">${k}</p><h3>${esc(nm(w))}</h3><p class="ch-s">${esc(txt(w,"summary"))}</p>${d.length?`<ul class="ch-d">${d.map(x=>`<li>${esc(x)}</li>`).join("")}</ul>`:""}</div>
     <div class="ch-a"><a class="btn btn-blue" data-msg="work" data-arg="${esc(nm(w))}" href="#contact">${U.want}</a><div class="ch-a2"><button class="btn btn-line" type="button" data-k="0">${U.all(nImg)}</button><button class="ib2 cp" type="button" aria-label="${U.link}" title="${U.link}">${ICON.lnk}</button></div></div>
   </header>
-  ${w.stage&&w.stage.after&&w.stage.before?storyHTML(w,s)+"</article>":`<div class="mos m${Math.min(tiles.length,cap)}">${mainHTML(main,w)}${tiles.map((t,j)=>tileHTML(t,j+1,j===tiles.length-1?more:0)).join("")}</div>
+  ${w.stage&&w.stage.after&&w.stage.before?storyHTML(w,s)+"</article>":w.layout==="wall"?wallHTML(w,s)+"</article>":`<div class="mos m${Math.min(tiles.length,cap)}">${mainHTML(main,w)}${tiles.map((t,j)=>tileHTML(t,j+1,j===tiles.length-1?more:0)).join("")}</div>
   ${rail.length?`<div class="rail-h"><b>${U.pairs(rail.length)}</b><span>${U.pairsH}</span><span class="rn"><button class="ib2" type="button" data-r="-1" aria-label="${U.prevR}">‹</button><button class="ib2" type="button" data-r="1" aria-label="${U.nextR}">›</button></span></div><div class="rail">${rail.map(x=>`<figure class="rc">${cmpHTML(x,x.cap)}<figcaption><span>${esc(x.cap)}</span><button class="ib3" type="button" data-k="${s.indexOf(x)}" aria-label="${U.open}">${ICON.exp}</button></figcaption></figure>`).join("")}</div>`:""}
 </article>`}`;
 }
@@ -155,7 +178,7 @@ function render(){
   if(!W.length){chs.innerHTML=`<p class="empty">${U.empty}</p>`;return}
   chs.innerHTML=W.map(chapter).join("");
   $("idx").innerHTML=W.map((w,i)=>`<a href="#${esc(slug(w))}"><b dir="ltr">${String(i+1).padStart(2,"0")}</b>${esc(nm(w))}</a>`).join("");
-  chs.querySelectorAll(".sx").forEach(bindStage);
+  chs.querySelectorAll(".sx").forEach(bindStage);chs.querySelectorAll(".wl").forEach(bindWall);
   chs.querySelectorAll(".cmp").forEach(bindCmp);
   chs.querySelectorAll(".cmp.reveal").forEach(c=>rio.observe(c));
   chs.querySelectorAll(".vid video").forEach(v=>{if(!RM)vio.observe(v)});
@@ -199,73 +222,34 @@ $("lbN").addEventListener("click",()=>step(1));
 lb.addEventListener("click",e=>{if(e.target===lb||e.target===stage)close()});
 document.addEventListener("keydown",e=>{if(!lb.classList.contains("on"))return;if(e.key==="Escape")close();const rtl=L==="ar";if(e.key==="ArrowLeft")step(rtl?1:-1);if(e.key==="ArrowRight")step(rtl?-1:1)});
 
-/* hero: every work forms from noise, the way AI generates it */
-const G={fig:$("gen"),c:$("genC"),still:document.querySelector(".gstill"),fr:[{src:document.querySelector(".gstill").getAttribute("src"),name:"DELMA",id:""}],i:0,ph:null,t0:0,run:true,cache:new Map(),nz:[],W:0,H:0};
-G.x=G.c.getContext("2d",{alpha:false});G.buf=document.createElement("canvas");G.bx=G.buf.getContext("2d");
-function gLoad(src){let e=G.cache.get(src);if(!e){e={img:new Image(),ok:false,sz:""};e.p=new Promise(r=>{e.img.onload=()=>{e.ok=true;r(e)};e.img.onerror=()=>r(e)});e.img.decoding="async";e.img.src=src;G.cache.set(src,e)}return e.p}
-function gSharp(src){
-  const e=G.cache.get(src);if(!e||!e.ok)return null;const key=G.W+"x"+G.H;
-  if(e.sz!==key){e.cv=e.cv||document.createElement("canvas");e.cv.width=G.W;e.cv.height=G.H;const x=e.cv.getContext("2d"),im=e.img,k=Math.max(G.W/im.naturalWidth,G.H/im.naturalHeight),w=im.naturalWidth*k,h=im.naturalHeight*k;x.drawImage(im,(G.W-w)/2,(G.H-h)/2,w,h);e.sz=key}
-  return e.cv;
+/* hook: which one would you buy? the visitor answers, the site times the answer */
+const HK={r:[{before:"uploads/hook-bag-before.webp",after:"uploads/hook-bag.webp",first:"before"}],i:0,t0:0,on:false,done:false,log:[]};
+const hkC=$("hkC"),hkT=$("hkT"),hkR=$("hkR"),hkO=[...hkC.querySelectorAll(".hk-o")];
+const num=(v,d)=>v.toLocaleString(L==="ar"?"ar-u-nu-arab":"en",{minimumFractionDigits:d||0,maximumFractionDigits:d||0});
+function hkSet(i){
+  HK.i=i;HK.done=false;HK.t0=0;const r=HK.r[i],o=r.first==="after"?[r.after,r.before]:[r.before,r.after];
+  hkC.className="hk-c";hkR.innerHTML="";hkT.firstChild.textContent=num(0,1);
+  const w=hkO.map((b,n)=>{const im=b.querySelector("img"),src=P(o[n]);b.disabled=false;b.dataset.pro=String(o[n]===r.after);if(im.getAttribute("src")!==src)im.src=src;return im.complete?0:new Promise(res=>{im.onload=im.onerror=res})});
+  [...$("hkD").children].forEach((d,n)=>d.classList.toggle("on",n<=i));
+  $("hkQ").textContent=txt(r,"question")||U.hkQ[i%U.hkQ.length];
+  Promise.all(w).then(()=>{if(HK.i===i&&!HK.done&&HK.on)HK.t0=performance.now()});
+  const nx=HK.r[i+1];if(nx)[nx.before,nx.after].forEach(s=>{new Image().src=P(s)});
 }
-function gSize(){
-  const r=G.fig.getBoundingClientRect(),d=Math.min(devicePixelRatio||1,1.25);
-  let w=Math.round(r.width*d),h=Math.round(r.height*d);const m=Math.max(w,h)/1000;if(m>1){w=Math.round(w/m);h=Math.round(h/m)}
-  if(w<2||h<2||(w===G.W&&h===G.H))return;G.W=G.c.width=G.buf.width=w;G.H=G.c.height=G.buf.height=h;
-  G.nz=[0,1,2].map(()=>{const c=document.createElement("canvas"),nw=Math.ceil(w/2),nh=Math.ceil(h/2);c.width=nw;c.height=nh;const x=c.getContext("2d"),d=x.createImageData(nw,nh),a=d.data;for(let j=0;j<a.length;j+=4){a[j]=Math.random()*255;a[j+1]=Math.random()*255;a[j+2]=Math.random()*255;a[j+3]=255}x.putImageData(d,0,0);return c});
+function hkPick(b){
+  if(HK.done)return;HK.done=true;const t=HK.t0?(performance.now()-HK.t0)/1000:0,pro=b.dataset.pro==="true",r=HK.r[HK.i];
+  HK.log.push({t,pro});hkO.forEach(x=>{x.disabled=true});hkT.firstChild.textContent=num(t,1);
+  const last=HK.i>=HK.r.length-1,n=HK.log.filter(x=>x.pro).length,all=HK.log.length,avg=HK.log.reduce((a,x)=>a+x.t,0)/all;
+  const h=last&&all>1?U.hkEnd(num(n),num(all),n===all):pro?(t<=6?U.hkFast(num(t,1)):U.hkSlow):U.hkPhone;
+  const s=last&&all>1?(n===all?U.hkEndS(num(avg,1)):U.hkEndM):pro?U.hkWhy[Math.min(HK.i,U.hkWhy.length-1)]:U.hkPhoneS;
+  hkR.innerHTML=`<div class="hk-w"><img src="${esc(P(r.after))}" alt=""></div><div class="hk-p"><h2>${h}</h2><p>${esc(s)}</p><figure><img src="${esc(P(r.before))}" alt=""><figcaption>${U.hkSame}${txt(r,"note")?`<small>${esc(txt(r,"note"))}</small>`:""}</figcaption></figure><div class="hk-b"><a class="btn btn-blue" data-msg="hook" href="#contact">${U.hkWa}</a><button class="btn btn-line" type="button" data-n>${last?U.hkAgain:U.hkNext}</button></div></div>`;
+  hkC.classList.add(hkO.indexOf(b)===(pro?0:1)?"s0":"s1");void hkR.offsetWidth;hkC.classList.add("res");wire();
 }
-function gDraw(src,t){
-  const sh=gSharp(src);if(!sh||!G.W)return false;const x=G.x,e=Math.max(0,Math.min(1,t));
-  const k=Math.min(1,.022+.978*Math.pow(e,2.4));
-  if(k>.985)x.drawImage(sh,0,0);
-  else{const bw=Math.max(2,Math.round(G.W*k)),bh=Math.max(2,Math.round(G.H*k));G.bx.imageSmoothingEnabled=true;G.bx.drawImage(sh,0,0,bw,bh);x.imageSmoothingEnabled=true;x.drawImage(G.buf,0,0,bw,bh,0,0,G.W,G.H)}
-  const na=Math.pow(1-e,1.15);
-  if(na>.004){x.globalAlpha=Math.min(1,na*1.02);x.imageSmoothingEnabled=false;x.drawImage(G.nz[(Math.random()*3)|0],-(Math.random()*6|0),-(Math.random()*6|0),G.W+8,G.H+8);x.globalAlpha=1;x.imageSmoothingEnabled=true}
-  return true;
-}
-const PH={from:1700,up:650,form:2500,hold:2700};
-function gPlan(f){return(f.from?["from","upf"]:[]).concat(["form","hold","up"])}
-function gCap(state,f,step){
-  $("genS").textContent=state;const n=$("genN");n.textContent=f.name;n.href="#"+(f.id||"work");
-  $("genK").textContent=step==null?"":step+" / 30";
-}
-function gStart(fi,first){
-  G.i=fi;const f=G.fr[fi];G.plan=gPlan(f);G.pi=0;G.t0=performance.now();
-  if(first)G.plan=["hold","up"];
-  gLoad(f.src);if(f.from)gLoad(f.from);const nx=G.fr[(fi+1)%G.fr.length];if(nx){gLoad(nx.src);if(nx.from)gLoad(nx.from)}
-}
-function gTick(now){
-  requestAnimationFrame(gTick);if(!G.run||!G.plan)return;if(G.dirty){G.dirty=false;gSize();G.last=""}
-  const f=G.fr[G.i],ph=G.plan[G.pi],dur=PH[ph==="upf"?"up":ph],t=(now-G.t0)/dur;
-  const need=ph==="from"||ph==="upf"?f.from:f.src,e=G.cache.get(need);
-  if(!e||!e.ok){G.t0=now;return}
-  const still=ph==="from"||ph==="hold",key=G.i+ph;
-  if(still){if(G.last!==key){gDraw(ph==="from"?f.from:f.src,1);gCap(ph==="from"?U.phone:U.done,f,ph==="from"?null:30);G.last=key}}
-  else if(now-(G.lf||0)>=32){G.lf=now;G.last=key;
-    if(ph==="upf"){gDraw(f.from,1-Math.min(1,t));gCap(U.forming,f,0)}
-    else if(ph==="form"){const v=Math.min(1,t);gDraw(f.src,ez(v));gCap(U.forming,f,Math.round(v*30))}
-    else if(ph==="up"){gDraw(f.src,1-Math.min(1,t));gCap(U.forming,f,null)}}
-  const tot=G.plan.reduce((a,p)=>a+PH[p==="upf"?"up":p],0),done=G.plan.slice(0,G.pi).reduce((a,p)=>a+PH[p==="upf"?"up":p],0)+Math.min(1,t)*dur;
-  if(!still||G.lb!==key){G.lb=still?key:"";$("genB").style.transform="scaleX("+(done/tot)+")"}
-  G.c.classList.add("on");
-  if(t>=1){
-    if(ph==="hold"&&!gReady((G.i+1)%G.fr.length)){G.t0=now-dur*.6;return}
-    G.pi++;G.t0=now;if(G.pi>=G.plan.length)gStart((G.i+1)%G.fr.length)}
-}
-function gReady(i){const n=G.fr[i],ok=s=>{const c=G.cache.get(s);return c&&c.ok};if(!n)return true;gLoad(n.src);if(n.from)gLoad(n.from);return ok(n.src)&&(!n.from||ok(n.from))}
-function gFrames(){
-  const fr=W.map(w=>{const src=w.hero?P(w.hero):w.cover?P(w.cover):"";return src?{src,from:!w.hero&&w.before?P(w.before):"",name:nm(w),id:slug(w)}:null}).filter(Boolean).slice(0,6);
-  if(!fr.length)return;const keep=G.fr[0].src;G.fr=fr;if(!fr.some(f=>f.src===keep))fr.unshift({src:keep,name:fr[0].name,id:fr[0].id});
-  const c=G.fr.findIndex(f=>f.src===keep);G.i=c<0?0:c;gReady((G.i+1)%G.fr.length);
-}
-if(RM){G.run=false;gCap(U.done,G.fr[0],null)}
-else{
-  new IntersectionObserver(es=>{G.run=es[0].isIntersecting;G.last=""},{threshold:.05}).observe(G.fig);
-  G.dirty=true;new ResizeObserver(()=>{G.dirty=true}).observe(G.fig);
-  gLoad(G.fr[0].src).then(()=>{gStart(0,true);requestAnimationFrame(gTick)});
-  if(/[?&]gen=/.test(location.search))window.__gen={seek:(src,t)=>{G.run=false;gSize();return gLoad(src).then(()=>gDraw(src,t))},G};
-}
-G.fig.addEventListener("click",e=>{if(e.target.closest("a"))return;const f=G.fr[G.i];if(f&&f.id){const el=$(f.id);if(el)el.scrollIntoView({behavior:RM?"auto":"smooth"})}});
+hkO.forEach(b=>b.addEventListener("click",()=>hkPick(b)));
+hkR.addEventListener("click",e=>{if(e.target.closest("[data-n]")){if(HK.i>=HK.r.length-1){HK.log=[];hkSet(0)}else hkSet(HK.i+1);hkO[0].focus({preventScroll:true})}});
+setInterval(()=>{if(HK.t0&&!HK.done&&HK.on){const v=(performance.now()-HK.t0)/1000;if(v<100)hkT.firstChild.textContent=num(v,1)}},100);
+new IntersectionObserver(e=>{const v=e[0].isIntersecting;if(v&&!HK.on&&!HK.done)HK.t0=performance.now();HK.on=v},{threshold:.4}).observe(hkC);
+document.addEventListener("visibilitychange",()=>{if(!document.hidden&&!HK.done&&HK.on)HK.t0=performance.now()});
+hkSet(0);
 
 /* theme */
 const tm=document.querySelector('meta[name="theme-color"]');
@@ -278,12 +262,13 @@ const dock=$("dock");
 new IntersectionObserver(es=>es.forEach(x=>dock.classList.toggle("on",!x.isIntersecting))).observe($("top"));
 
 /* data */
+fetch(P("content/hook.json"),{cache:"no-cache"}).then(r=>r.ok?r.json():0).then(d=>{const r=d&&(d.rounds||[]).filter(x=>x&&x.before&&x.after);if(r&&r.length){HK.r=r;$("hkD").innerHTML=r.map(()=>"<i></i>").join("");if(!HK.done&&HK.i===0&&!HK.log.length)hkSet(0)}}).catch(()=>{});
 const get=u=>fetch(P(u),{cache:"no-cache"}).then(r=>{if(!r.ok)throw 0;return r.json()});
 Promise.allSettled([get("content/works.json"),get("content/settings.json")]).then(([w,s])=>{
   if(w.status==="fulfilled")W=(w.value.works||[]).filter(x=>x&&x.title);
   if(s.status==="fulfilled")S=s.value||{};
   if(S.photo){const ph=document.querySelector(".ph");if(ph){const im=new Image();im.className="photo";im.alt=L==="ar"?"أحمد":"Ahmed";im.onload=()=>ph.classList.add("has");im.src=P(S.photo);ph.append(im)}}
-  render();gFrames();
+  render();
   const h=decodeURIComponent(location.hash.slice(1));if(h.startsWith("w-")){const el=$(h);if(el)requestAnimationFrame(()=>el.scrollIntoView())}
 });
 wire();

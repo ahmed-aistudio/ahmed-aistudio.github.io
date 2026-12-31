@@ -1,0 +1,31 @@
+{
+  "rounds": [
+    {
+      "question_ar": "أيّهما تشتري؟",
+      "question_en": "Which one would you buy?",
+      "before": "/uploads/hook-bag-before.webp",
+      "after": "/uploads/hook-bag.webp",
+      "first": "before",
+      "note_ar": "",
+      "note_en": ""
+    },
+    {
+      "question_ar": "وأيّهما تشتهي؟",
+      "question_en": "Which one would you eat?",
+      "before": "/uploads/hook-cookies-before.webp",
+      "after": "/uploads/hook-cookies.webp",
+      "first": "after",
+      "note_ar": "",
+      "note_en": ""
+    },
+    {
+      "question_ar": "وأيّهما تلبس؟",
+      "question_en": "Which one would you wear?",
+      "before": "/uploads/hook-watch-before.webp",
+      "after": "/uploads/hook-watch.webp",
+      "first": "before",
+      "note_ar": "عمل شخصي غير تابع للشركة",
+      "note_en": "Personal work, not affiliated with the brand"
+    }
+  ]
+}

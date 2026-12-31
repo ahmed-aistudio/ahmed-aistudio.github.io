@@ -9,13 +9,12 @@
       ],
       "kind": "product",
       "layout": "",
-      "summary_ar": "ساعة حقيقية صوّرتها بالجوال، ثم بنيت لها حملة كاملة: صورة استوديو، وفيلمان إعلانيان، وثلاثة إعلانات. عمل شخصي يُظهر ما أستطيع صنعه لمنتجك.",
-      "summary_en": "A real watch, photographed on a phone, then given a full campaign: a studio shot, two ad films and three ads. A personal project that shows what I can do for your product.",
-      "deliverables_ar": "صورة استوديو، فيلمان إعلانيان، ثلاثة إعلانات",
-      "deliverables_en": "Studio shot, two ad films, three ads",
-      "hero": "/assets/delma-hero.webp",
-      "video": "/uploads/delma-ad-film.mp4",
-      "poster": "/uploads/delma-ad-film-poster.webp",
+      "summary_ar": "ساعة حقيقية صوّرتها بالجوال، ثم بنيت لها حملة كاملة: صورة استوديو، وفيلم إعلاني، وثلاثة إعلانات. عمل شخصي يُظهر ما أستطيع صنعه لمنتجك.",
+      "summary_en": "A real watch, photographed on a phone, then given a full campaign: a studio shot, an ad film and three ads. A personal project that shows what I can do for your product.",
+      "deliverables_ar": "صورة استوديو، فيلم إعلاني، ثلاثة إعلانات",
+      "deliverables_en": "Studio shot, ad film, three ads",
+      "video": "/uploads/delma-hand-film.mp4",
+      "poster": "/uploads/delma-hand-film-poster.webp",
       "cover": "/uploads/delma-studio.webp",
       "cover_caption_ar": "من صورة الجوال إلى صورة الاستوديو",
       "cover_caption_en": "From phone photo to studio shot",
@@ -40,12 +39,6 @@
           "image": "/uploads/delma-dark.webp",
           "caption_ar": "لقطة ماكرو",
           "caption_en": "Macro shot"
-        },
-        {
-          "video": "/uploads/delma-story-film.mp4",
-          "image": "/uploads/delma-story-film-poster.webp",
-          "caption_ar": "الفيلم الثاني",
-          "caption_en": "Second film"
         }
       ],
       "youtube": "",
@@ -83,49 +76,78 @@
         "ads"
       ],
       "kind": "real",
-      "layout": "tall",
-      "summary_ar": "مشروع حلويات منزلي حقيقي. كانت صور منتجاته من الجوال، فحوّلتها إلى صور احترافية تفتح الشهية، وصممت له قائمة الأسعار. اسحب الخط في أي صورة لترى الفرق.",
-      "summary_en": "A real home-made sweets business. Its product photos were taken on a phone; I turned them into appetising professional shots and designed its price menu. Drag the line on any picture to see the difference.",
-      "deliverables_ar": "تحويل صور الجوال إلى صور احترافية، صور منتجات، تصميم قائمة الأسعار",
-      "deliverables_en": "Phone photos made professional, product shots, price menu design",
-      "hero": "",
+      "layout": "wall",
+      "summary_ar": "مشروع حلويات منزلي حقيقي، كانت كل صوره من الجوال. حوّلتها إلى صور احترافية تفتح الشهية، وصممت له قائمة الأسعار.",
+      "summary_en": "A real home-made sweets business whose photos were all taken on a phone. I turned them into appetising professional shots and designed its price menu.",
+      "deliverables_ar": "عشرة منتجات قبل وبعد، تصميم قائمة الأسعار",
+      "deliverables_en": "Ten products before and after, price menu design",
       "video": "",
       "poster": "",
-      "cover": "/uploads/sweets-pastry-after.webp",
-      "before": "/uploads/sweets-pastry-before.webp",
-      "cover_caption_ar": "المعجنات: قبل وبعد",
-      "cover_caption_en": "Pastries: before and after",
+      "cover": "/uploads/sw-strawberry.webp",
+      "before": "/uploads/sw-strawberry-before.webp",
+      "cover_caption_ar": "كيكة الفراولة",
+      "cover_caption_en": "Strawberry cake",
       "gallery": [
         {
-          "image": "/uploads/sweets-maamoul-after.webp",
-          "caption_ar": "علبة المعمول: قبل وبعد",
-          "caption_en": "Ma'amoul box: before and after",
-          "before": "/uploads/sweets-maamoul-before.webp"
+          "image": "/uploads/sw-chocolates.webp",
+          "before": "/uploads/sw-chocolates-before.webp",
+          "caption_ar": "شوكولاتة محشية",
+          "caption_en": "Filled chocolates"
         },
         {
-          "image": "/uploads/sweets-choc-cake-hd.webp",
-          "caption_ar": "كعكة الشوكولاتة",
-          "caption_en": "Chocolate cake"
+          "image": "/uploads/sw-cookies.webp",
+          "before": "/uploads/sw-cookies-before.webp",
+          "caption_ar": "كوكيز الشوكولاتة",
+          "caption_en": "Chocolate cookies"
         },
         {
-          "image": "/uploads/sweets-bouquet-hd.webp",
-          "caption_ar": "باقة الشوكولاتة",
-          "caption_en": "Chocolate bouquet"
+          "image": "/uploads/sw-butter.webp",
+          "before": "/uploads/sw-butter-before.webp",
+          "caption_ar": "بيتي فور",
+          "caption_en": "Petit fours"
         },
         {
-          "image": "/uploads/sweets-plate.webp",
-          "caption_ar": "طبق المعجنات",
-          "caption_en": "Pastry plate"
+          "image": "/uploads/sw-sesame.webp",
+          "before": "/uploads/sw-sesame-before.webp",
+          "caption_ar": "كعك محشي",
+          "caption_en": "Stuffed kaak"
         },
         {
-          "image": "/uploads/sweets-cups.webp",
-          "caption_ar": "كاسات الحلى",
-          "caption_en": "Dessert cups"
+          "image": "/uploads/sw-maamoul.webp",
+          "before": "/uploads/sw-maamoul-before.webp",
+          "caption_ar": "معمول",
+          "caption_en": "Ma'amoul"
+        },
+        {
+          "image": "/uploads/sw-roll.webp",
+          "before": "/uploads/sw-roll-before.webp",
+          "caption_ar": "سويس رول",
+          "caption_en": "Swiss roll"
+        },
+        {
+          "image": "/uploads/sw-pastry.webp",
+          "before": "/uploads/sw-pastry-before.webp",
+          "caption_ar": "معجنات مورّقة",
+          "caption_en": "Flaky pastry"
+        },
+        {
+          "image": "/uploads/sw-salted.webp",
+          "before": "/uploads/sw-salted-before.webp",
+          "caption_ar": "كعك مالح",
+          "caption_en": "Savoury kaak"
+        },
+        {
+          "image": "/uploads/sw-wheat.webp",
+          "before": "/uploads/sw-wheat-before.webp",
+          "caption_ar": "كعك بالبر",
+          "caption_en": "Wholewheat kaak"
         },
         {
           "image": "/uploads/sweets-price-list.webp",
-          "caption_ar": "تصميم قائمة الأسعار",
-          "caption_en": "Price menu design"
+          "caption_ar": "وصممت له قائمة الأسعار",
+          "caption_en": "And I designed its price menu",
+          "text_ar": "أصناف حقيقية وأسعار حقيقية يبيع بها المشروع كل يوم. الاسم وبيانات التواصل مخفية حفاظاً على الخصوصية.",
+          "text_en": "Real items at the real prices the business sells at. The name and contact details are hidden for privacy."
         }
       ],
       "youtube": ""
@@ -144,7 +166,6 @@
       "summary_en": "A luxury chocolate brand built from scratch to the ad: logo, colours and packaging, then product photography and an ad film that bring out the gloss of the chocolate and the richness of the box.",
       "deliverables_ar": "شعار وهوية بصرية، تصميم التغليف، صور منتجات، فيلم إعلاني",
       "deliverables_en": "Logo and identity, packaging design, product photos, ad film",
-      "hero": "",
       "video": "/uploads/mochi-film.mp4",
       "poster": "/uploads/mochi-film-poster.webp",
       "cover": "/uploads/mochi-gold.webp",
@@ -244,7 +265,6 @@
       "slug": "sayyidati",
       "kind": "real",
       "layout": "",
-      "hero": "",
       "deliverables_ar": "شعار وهوية بصرية، صور منتجات فاخرة، إعلانات عروض",
       "deliverables_en": "Logo and identity, luxury product photos, offer ads"
     },
@@ -297,7 +317,6 @@
       "slug": "lavoro",
       "kind": "concept",
       "layout": "",
-      "hero": "",
       "deliverables_ar": "شعار وهوية متكاملة، صور منتجات، لوحات إعلانية",
       "deliverables_en": "Logo and full identity, product photos, billboards"
     }

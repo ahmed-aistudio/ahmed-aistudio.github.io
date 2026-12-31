@@ -58,6 +58,7 @@ collections:
                 options:
                   - { label: "عريض: للفيديو والصور الأفقية", value: wide }
                   - { label: "طولي: لصور الجوال وقبل وبعد", value: tall }
+                  - { label: "جدار قبل وبعد: زر واحد يغيّر كل الصور", value: wall }
               - { name: summary_ar, label: وصف قصير بالعربية, widget: text }
               - { name: summary_en, label: وصف قصير بالإنجليزية, widget: text, required: false }
               - { name: deliverables_ar, label: "ماذا سلّمت؟ بالعربية (افصل بفاصلة ، )", widget: string, required: false }
@@ -104,8 +105,30 @@ collections:
                   - { name: video, label: "فيديو MP4 بدل الصورة (اختياري، والصورة تصير غلافه)", widget: file, required: false }
                   - { name: caption_ar, label: تعليق بالعربية, widget: string, required: false }
                   - { name: caption_en, label: تعليق بالإنجليزية, widget: string, required: false }
-              - { name: hero, label: "صورة خاصة لبداية الموقع (اختياري)", widget: image, required: false }
+                  - { name: text_ar, label: "شرح إضافي بالعربية (اختياري، يظهر في الجدار)", widget: text, required: false }
+                  - { name: text_en, label: "شرح إضافي بالإنجليزية (اختياري)", widget: text, required: false }
               - { name: youtube, label: "رابط يوتيوب (اختياري، للفيديوهات الطويلة)", widget: string, required: false }
+      - name: hook
+        label: "بداية الموقع: أيّهما تشتري؟"
+        file: content/hook.json
+        fields:
+          - name: rounds
+            label: المنتجات
+            label_singular: منتج
+            widget: list
+            fields:
+              - { name: question_ar, label: السؤال بالعربية, widget: string }
+              - { name: question_en, label: السؤال بالإنجليزية, widget: string, required: false }
+              - { name: before, label: "صورة الجوال (أفقية)", widget: image }
+              - { name: after, label: "الصورة الاحترافية (أفقية)", widget: image }
+              - name: first
+                label: "أي صورة تظهر أولاً؟"
+                widget: select
+                options:
+                  - { label: صورة الجوال, value: before }
+                  - { label: الصورة الاحترافية, value: after }
+              - { name: note_ar, label: "ملاحظة صغيرة بالعربية (اختياري)", widget: string, required: false }
+              - { name: note_en, label: "ملاحظة صغيرة بالإنجليزية (اختياري)", widget: string, required: false }
       - name: settings
         label: بيانات التواصل
         file: content/settings.json
