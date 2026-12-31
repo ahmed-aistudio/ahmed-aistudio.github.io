@@ -10,7 +10,7 @@ const U={
   hkSame:"المنتج نفسه بصورة الجوال",hkWa:"أريد أن يختار العملاء منتجي",hkNext:"جرّب منتجاً آخر",hkAgain:"أعد التجربة",
   hkEnd:(n,a,f)=>f?`<b>${n}</b> من ${a}. الصورة الاحترافية كل مرة`:`<b>${n}</b> من ${a} للصورة الاحترافية`,hkEndS:t=>`متوسط قرارك ${t} ثانية، ولم تسأل عن السعر ولا الجودة. هكذا يختار عملاؤك كل يوم.`,hkEndM:"المنتجات نفسها في كل مرة. الصورة وحدها كانت تغيّر قرارك.",
   stA:"صورة جوال عادية",stAs:"بدون استوديو، وبدون إضاءة، وبدون مصوّر.",stB:"نفس المنتج.\nعالم آخر.",stBs:"لم يُصوَّر من جديد. هذه صورة الجوال نفسها بعد أن عملت عليها.",hold:"اضغط مطولاً لترى الأصل",go:"انزل وشاهد ما يحدث",stL1:"صورة الجوال الأصلية",stL2:"بعد العمل عليها",
-  wlT:"زر واحد يغيّر المشروع كله",wlS:"كل هذه الصور التُقطت بالجوال. اضغط الزر وشاهد ما يحدث، ثم اضغط أي صورة لتقارنها بنفسك.",wl1:"صور الجوال",wl2:"بعد العمل عليها",
+  wlT:"زر واحد يغيّر المشروع كله",wlS:"كل هذه الصور التُقطت بالجوال. اضغط الزر، وشاهدها تتغير واحدة بعد الأخرى.",wlC:"اضغط أي منتج لتقارنه وحده، على راحتك",drag:"اسحب الخط يميناً ويساراً",snd1:"شغّل الموسيقى",snd0:"كتم",wl1:"صور الجوال",wl2:"بعد العمل عليها",
   srcT:"كل شيء بدأ بهذه الصور",srcS:"صور جوال عادية، في يد عادية. أرسل لي مثلها لمنتجك، وأريك ما الذي يمكن أن يصير إليه.",srcB:"أرسل صور منتجي",filmT:"ثم جعلتها تتحرك",adsT:"ثم صارت حملة كاملة",
   phone:"صورة الجوال الأصلية",empty:"تُضاف الأعمال قريباً.",prevR:"السابق",nextR:"التالي",
   msg:{hook:"السلام عليكم أحمد، جرّبت سؤال «أيّهما تشتري؟» في موقعك واخترت الصورة الاحترافية. أريد صوراً مثلها لمنتجي.",general:"السلام عليكم أحمد، شفت موقعك وعندي سؤال.",ad:"السلام عليكم أحمد، عندي منتج وأريد له صوراً وإعلاناً بالذكاء الاصطناعي.",brand:"السلام عليكم أحمد، أريد هوية بصرية وشعاراً لعلامتي.",edit:"السلام عليكم أحمد، عندي فيديو وأريد له مونتاج.",
@@ -25,7 +25,7 @@ const U={
   hkSame:"The same product, phone photo",hkWa:"I want customers to choose mine",hkNext:"Try another product",hkAgain:"Play again",
   hkEnd:(n,a,f)=>f?`<b>${n}</b> out of ${a}. The professional photo every time`:`<b>${n}</b> out of ${a} for the professional photo`,hkEndS:t=>`${t} seconds on average, and you never asked about price or quality. This is how your customers choose every day.`,hkEndM:"The same products every time. Only the picture was changing your mind.",
   stA:"An ordinary phone photo",stAs:"No studio. No lighting. No photographer.",stB:"Same product.\nAnother world.",stBs:"It was never photographed again. This is the same phone photo after I worked on it.",hold:"Press and hold to see the original",go:"Scroll and watch what happens",stL1:"Original phone photo",stL2:"After my work",
-  wlT:"One switch changes the whole project",wlS:"Every one of these was taken on a phone. Flip the switch and watch, then tap any picture to compare it yourself.",wl1:"Phone photos",wl2:"After my work",
+  wlT:"One switch changes the whole project",wlS:"Every one of these was taken on a phone. Flip the switch and watch them change one by one.",wlC:"Tap any product to compare it on its own, at your own pace",drag:"Drag the line left and right",snd1:"Play the music",snd0:"Mute",wl1:"Phone photos",wl2:"After my work",
   srcT:"It all started with these photos",srcS:"Ordinary phone photos, in an ordinary hand. Send me yours, and I will show you what your product can become.",srcB:"Send my product photos",filmT:"Then I made it move",adsT:"Then it became a campaign",
   phone:"Original phone photo",empty:"Work is being added soon.",prevR:"Previous",nextR:"Next",
   msg:{hook:"Hi Ahmed, I tried “Which one would you buy?” on your website and chose the professional photo. I would like photos like that for my product.",general:"Hi Ahmed, I saw your website and have a question.",ad:"Hi Ahmed, I have a product and would like AI photos and an ad for it.",brand:"Hi Ahmed, I would like a brand identity and logo.",edit:"Hi Ahmed, I have a video that needs editing.",
@@ -43,6 +43,8 @@ const $=id=>document.getElementById(id);
 const ICON={snd:'<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 5 6 9H3v6h3l5 4z"/><path class="w1" d="M15.5 8.5a5 5 0 0 1 0 7"/><path class="w2" d="M18.5 5.5a9 9 0 0 1 0 13"/><path class="x" d="m16 9 6 6m0-6-6 6"/></svg>',
  exp:'<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M14 4h6v6M10 20H4v-6M20 4l-7 7M4 20l7-7"/></svg>',
  lnk:'<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 13a5 5 0 0 0 7.5.5l3-3a5 5 0 0 0-7-7l-1.7 1.7"/><path d="M14 11a5 5 0 0 0-7.5-.5l-3 3a5 5 0 0 0 7 7l1.7-1.7"/></svg>',
+ hand:'<svg viewBox="0 0 24 24" fill="#fff" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8.5 13.2V4.6a1.6 1.6 0 0 1 3.2 0v5.6l5 .9c1.5.3 2.5 1.6 2.3 3.1l-.6 4.3a3.3 3.3 0 0 1-3.3 2.9h-3.4c-1.1 0-2.1-.5-2.8-1.4l-3.8-5a1.5 1.5 0 0 1 2.2-2z"/></svg>',
+ cmp:'<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v16M8.5 8.5 5 12l3.5 3.5M15.5 8.5 19 12l-3.5 3.5"/></svg>',
  play:'<svg width="26" height="26" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>'};
 let S={},W=[],BN="";
 const chs=$("chs");
@@ -73,7 +75,7 @@ function slides(w){
 const cmpHTML=(s,alt,cls)=>`<div class="cmp ${cls||""}"><img src="${esc(s.before)}" alt="${esc(alt+" — "+U.before)}" loading="lazy"><img class="af" src="${esc(s.src)}" alt="${esc(alt+" — "+U.after)}" loading="lazy"><span class="bar"></span><span class="l1">${U.before}</span><span class="l2">${U.after}</span><input type="range" min="0" max="100" value="50" aria-label="${U.before} / ${U.after}"></div>`;
 function mainHTML(s,w){
   const t=esc(nm(w));
-  if(s.t==="video")return`<div class="mm vid"><video muted loop playsinline preload="none"${s.poster?` poster="${esc(s.poster)}"`:""} aria-label="${t} — ${U.film}"><source src="${esc(s.src)}" type="video/mp4"></video><button class="ib3 snd" type="button" aria-pressed="false" aria-label="${U.soundOn}">${ICON.snd}</button><button class="ib3 exp" type="button" data-k="0" aria-label="${U.open}">${ICON.exp}</button></div>`;
+  if(s.t==="video")return`<div class="mm vid"><video muted loop playsinline preload="none"${s.poster?` poster="${esc(s.poster)}"`:""} aria-label="${t} — ${U.film}"><source src="${esc(s.src)}" type="video/mp4"></video><button class="ib3 snd" type="button" aria-pressed="false">${ICON.snd}<span>${U.snd1}</span></button><button class="ib3 exp" type="button" data-k="0" aria-label="${U.open}">${ICON.exp}</button></div>`;
   if(s.t==="img"&&s.before)return`<div class="mm">${cmpHTML(s,nm(w),"reveal")}<button class="ib3 exp" type="button" data-k="0" aria-label="${U.open}">${ICON.exp}</button></div>`;
   if(s.t==="yt")return`<button class="mm" type="button" data-k="0" aria-label="${t} — ${U.film}"><img src="${esc(s.src)}" alt="" loading="lazy"><span class="pl">${ICON.play}</span></button>`;
   return`<button class="mm" type="button" data-k="0" aria-label="${t} — ${esc(s.cap)}"><img src="${esc(s.src)}" alt="${t}" loading="lazy"></button>`;
@@ -86,15 +88,28 @@ function tileHTML(s,k,more){
 /* wall: one switch flips every phone photo to the finished one */
 function wallHTML(w,s){
   const p=s.filter(x=>x.before),o=s.filter(x=>!x.before&&x.t==="img"),t=esc(nm(w));
-  return`<div class="wl"><div class="wl-h"><div><h4>${U.wlT}</h4><p>${U.wlS}</p></div><button class="wl-s" type="button" role="switch" aria-checked="false" aria-label="${U.wl1} / ${U.wl2}"><span>${U.wl1}</span><i aria-hidden="true"></i><span>${U.wl2}</span></button></div>
-  <div class="wl-g">${p.map((x,n)=>`<button class="wt" type="button" data-k="${s.indexOf(x)}" style="--i:${n}" aria-label="${esc(x.cap)}"><span class="wf"><img src="${esc(x.before)}" alt="${t} — ${esc(x.cap)} — ${U.before}" loading="lazy"><img src="${esc(x.src)}" alt="${t} — ${esc(x.cap)} — ${U.after}" loading="lazy"></span><em>${esc(x.cap)}</em></button>`).join("")}</div></div>
+  return`<div class="wl"><div class="wl-h"><div><h4>${U.wlT}</h4><p>${U.wlS}</p></div><button class="wl-s" type="button" role="switch" aria-checked="false" aria-label="${U.wl1} / ${U.wl2}"><span>${U.wl1}</span><i aria-hidden="true"></i><span>${U.wl2}</span></button></div><p class="wl-c">${ICON.hand}${U.wlC}</p>
+  <div class="wl-g">${p.map((x,n)=>`<button class="wt" type="button" data-k="${s.indexOf(x)}" style="--i:${n}" aria-label="${esc(x.cap)}"><span class="wf"><img src="${esc(x.before)}" alt="${t} — ${esc(x.cap)} — ${U.before}" loading="lazy"><img src="${esc(x.src)}" alt="${t} — ${esc(x.cap)} — ${U.after}" loading="lazy"></span><em>${esc(x.cap)}</em><u>${ICON.cmp}</u></button>`).join("")}<span class="wl-hd" aria-hidden="true">${ICON.hand}</span></div></div>
   ${o.map(x=>`<div class="mn"><button class="mn-i" type="button" data-k="${s.indexOf(x)}" aria-label="${esc(x.cap)}"><img src="${esc(x.src)}" alt="${t} — ${esc(x.cap)}" loading="lazy"></button><div><h4>${esc(x.cap)}</h4>${x.text?`<p>${esc(x.text)}</p>`:""}<a class="btn btn-blue" data-msg="work" data-arg="${t}" href="#contact">${U.want}</a></div></div>`).join("")}`;
 }
 function bindWall(el){
-  const s=el.querySelector(".wl-s");let used=false;
-  const set=v=>{s.setAttribute("aria-checked",String(v));el.classList.toggle("on",v)};
+  const s=el.querySelector(".wl-s"),g=el.querySelector(".wl-g"),hd=el.querySelector(".wl-hd"),ts=[...el.querySelectorAll(".wt")];
+  let used=false,seen=false,vis=false,calm=0,n=-1;
+  const set=v=>{s.setAttribute("aria-checked",String(v));el.classList.toggle("on",v);calm=performance.now()+ts.length*200+1100;hd.classList.remove("on")};
   s.addEventListener("click",()=>{used=true;set(s.getAttribute("aria-checked")!=="true")});
-  new IntersectionObserver((e,o)=>{if(e[0].isIntersecting){o.disconnect();setTimeout(()=>{if(!used)set(true)},RM?0:1500)}},{threshold:innerWidth<700?.25:.6}).observe(el);
+  new IntersectionObserver((e,o)=>{if(e[0].isIntersecting){o.disconnect();setTimeout(()=>{if(!used)set(true)},RM?0:2600)}},{threshold:innerWidth<700?.25:.6}).observe(el);
+  /* a hand taps one product after another until the visitor tries it */
+  g.addEventListener("click",()=>{seen=true;hd.classList.remove("on")});
+  new IntersectionObserver(e=>{vis=e[0].isIntersecting;if(!vis)hd.classList.remove("on")},{threshold:.15}).observe(g);
+  if(RM)return;
+  setInterval(()=>{
+    if(seen||!vis||document.hidden||!calm||performance.now()<calm||lb.classList.contains("on"))return;
+    const top=innerWidth<700?150:80,bot=innerHeight-(innerWidth<700?100:20),gr=g.getBoundingClientRect(),ok=ts.map((t,i)=>[t,i,t.getBoundingClientRect()]).filter(x=>x[2].top>top&&x[2].bottom<bot);
+    if(!ok.length)return;const nx=ok.find(x=>x[1]>n)||ok[0];n=nx[1]>=ok[ok.length-1][1]?-1:nx[1];const [t,,r]=nx;
+    hd.style.transform=`translate(${r.left-gr.left+r.width*.5}px,${r.top-gr.top+r.height*.52}px)`;hd.classList.add("on");
+    setTimeout(()=>{if(seen||!vis)return;hd.classList.add("tap");setTimeout(()=>hd.classList.remove("tap"),720);
+      const im=t.querySelectorAll(".wf img")[el.classList.contains("on")?0:1],pk=document.createElement("span");pk.className="pk";const c=new Image();c.src=im.src;c.alt="";pk.append(c);t.querySelector(".wf").after(pk);setTimeout(()=>pk.remove(),1900)},760);
+  },3400);
 }
 /* story: phone photo -> studio, then the film, then the campaign */
 function storyHTML(w,s){
@@ -187,7 +202,7 @@ function render(){
 chs.addEventListener("click",e=>{
   const ch=e.target.closest(".ch");if(!ch)return;const i=+ch.dataset.i;
   const k=e.target.closest("[data-k]");if(k){open(i,+k.dataset.k);return}
-  const snd=e.target.closest(".snd");if(snd){const v=snd.parentNode.querySelector("video");v.muted=!v.muted;snd.setAttribute("aria-pressed",String(!v.muted));snd.setAttribute("aria-label",v.muted?U.soundOn:U.soundOff);if(!v.muted){const p=v.play();if(p)p.catch(()=>{})}return}
+  const snd=e.target.closest(".snd");if(snd){const v=snd.parentNode.querySelector("video");v.muted=!v.muted;snd.setAttribute("aria-pressed",String(!v.muted));snd.querySelector("span").textContent=v.muted?U.snd1:U.snd0;if(!v.muted){v.currentTime=0;const p=v.play();if(p)p.catch(()=>{})}return}
   if(e.target.closest(".vid video")){open(i,0);return}
   const cp=e.target.closest(".cp");if(cp){share(ch.id);return}
   const rn=e.target.closest("[data-r]");if(rn){const r=ch.querySelector(".rail"),dir=L==="ar"?-1:1;r.scrollBy({left:+rn.dataset.r*dir*r.clientWidth*.8,behavior:RM?"auto":"smooth"})}
@@ -204,13 +219,14 @@ const lb=$("lb"),stage=$("stage"),lbT=$("lbT"),lbC=$("lbC");
 let cur=[],idx=0,title="",last=null;
 function show(){
   const s=cur[idx];
-  if(s.t==="img"&&s.before){stage.innerHTML=`<div class="lcmp"><img src="${esc(s.src)}" alt="${esc(title+" — "+U.after)}"><img class="bf" src="${esc(s.before)}" alt="${esc(title+" — "+U.before)}"><span class="bar"></span><span class="l1">${U.before}</span><span class="l2">${U.after}</span><input type="range" min="0" max="100" value="50" aria-label="${U.before} / ${U.after}"></div>`;const c=stage.querySelector(".lcmp"),r=c.querySelector("input"),im=c.querySelector("img");const f=()=>c.style.setProperty("--p",r.value+"%");r.addEventListener("input",f);f();const fit=()=>requestAnimationFrame(()=>fitCmp(c,im));if(im.complete)fit();else im.onload=fit}
+  if(s.t==="img"&&s.before){stage.innerHTML=`<div class="lcmp"><img src="${esc(s.src)}" alt="${esc(title+" — "+U.after)}"><img class="bf" src="${esc(s.before)}" alt="${esc(title+" — "+U.before)}"><span class="bar"></span><span class="l1">${U.before}</span><span class="l2">${U.after}</span><input type="range" min="0" max="100" value="50" aria-label="${U.before} / ${U.after}"><span class="tip">${U.drag}</span></div>`;const c=stage.querySelector(".lcmp"),r=c.querySelector("input"),im=c.querySelector("img");const f=()=>c.style.setProperty("--p",r.value+"%");r.addEventListener("input",()=>{c.classList.add("used");f()});f();demo(c,r,f);const fit=()=>requestAnimationFrame(()=>fitCmp(c,im));if(im.complete)fit();else im.onload=fit}
   else if(s.t==="img")stage.innerHTML=`<img src="${esc(s.src)}" alt="${esc(title+" — "+s.cap)}">`;
   else if(s.t==="video")stage.innerHTML=`<video src="${esc(s.src)}"${s.poster?` poster="${esc(s.poster)}"`:""} controls autoplay playsinline preload="metadata"></video>`;
   else stage.innerHTML=`<iframe src="https://www.youtube-nocookie.com/embed/${esc(s.id)}?autoplay=1" title="${esc(title)}" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen></iframe>`;
   lbT.textContent=title+(s.cap&&s.cap!==title?" · "+s.cap:"");lbC.textContent=(idx+1)+" / "+cur.length;
   $("lbP").hidden=$("lbN").hidden=cur.length<2;
 }
+function demo(c,r,f){if(RM)return;const t0=performance.now()+350,D=2300;(function fr(n){if(!c.isConnected||c.classList.contains("used"))return;const t=Math.max(0,Math.min(1,(n-t0)/D));r.value=50+34*Math.sin(t*Math.PI*2)*(1-t*.35);f();if(t<1)requestAnimationFrame(fr)})(t0)}
 function fitCmp(c,im){if(!im.naturalWidth)return;const w=stage.clientWidth,h=stage.clientHeight,k=Math.min(w/im.naturalWidth,h/im.naturalHeight);c.style.width=Math.round(im.naturalWidth*k)+"px";c.style.height=Math.round(im.naturalHeight*k)+"px"}
 addEventListener("resize",()=>{const c=stage.querySelector(".lcmp");if(c)fitCmp(c,c.querySelector("img"))});
 function open(i,k){const w=W[i];if(!w)return;cur=slides(w);if(!cur.length)return;title=nm(w);idx=Math.min(k||0,cur.length-1);last=document.activeElement;chs.querySelectorAll(".vid video").forEach(v=>v.pause());lb.classList.add("on");show();document.body.style.overflow="hidden";$("lbX").focus()}

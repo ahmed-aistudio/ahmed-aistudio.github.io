@@ -9,12 +9,12 @@
       ],
       "kind": "product",
       "layout": "",
-      "summary_ar": "ساعة حقيقية صوّرتها بالجوال، ثم بنيت لها حملة كاملة: صورة استوديو، وفيلم إعلاني، وثلاثة إعلانات. عمل شخصي يُظهر ما أستطيع صنعه لمنتجك.",
-      "summary_en": "A real watch, photographed on a phone, then given a full campaign: a studio shot, an ad film and three ads. A personal project that shows what I can do for your product.",
-      "deliverables_ar": "صورة استوديو، فيلم إعلاني، ثلاثة إعلانات",
-      "deliverables_en": "Studio shot, ad film, three ads",
-      "video": "/uploads/delma-hand-film.mp4",
-      "poster": "/uploads/delma-hand-film-poster.webp",
+      "summary_ar": "ساعة حقيقية صوّرتها بالجوال، ثم بنيت لها حملة كاملة: صورة استوديو، وفيلمان إعلانيان، وثلاثة إعلانات. عمل شخصي يُظهر ما أستطيع صنعه لمنتجك.",
+      "summary_en": "A real watch, photographed on a phone, then given a full campaign: a studio shot, two ad films and three ads. A personal project that shows what I can do for your product.",
+      "deliverables_ar": "صورة استوديو، فيلمان إعلانيان، ثلاثة إعلانات",
+      "deliverables_en": "Studio shot, two ad films, three ads",
+      "video": "/uploads/delma-main-film.mp4",
+      "poster": "/uploads/delma-main-film-poster.webp",
       "cover": "/uploads/delma-studio.webp",
       "cover_caption_ar": "من صورة الجوال إلى صورة الاستوديو",
       "cover_caption_en": "From phone photo to studio shot",
@@ -39,6 +39,12 @@
           "image": "/uploads/delma-dark.webp",
           "caption_ar": "لقطة ماكرو",
           "caption_en": "Macro shot"
+        },
+        {
+          "video": "/uploads/delma-hand-film.mp4",
+          "image": "/uploads/delma-hand-film-poster.webp",
+          "caption_ar": "الفيلم الثاني: الساعة في اليد",
+          "caption_en": "Second film: the watch in hand"
         }
       ],
       "youtube": "",
