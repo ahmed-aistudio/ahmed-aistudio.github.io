@@ -112,6 +112,62 @@ collections:
                   - { name: image, label: الصورة, widget: image }
                   - { name: name_ar, label: الاسم بالعربية, widget: string }
                   - { name: name_en, label: الاسم بالإنجليزية, widget: string, required: false }
+              - name: cards
+                label: "بطاقات تفاصيل المنتج (بنفس تقسيم بطاقات سيدتي)"
+                label_singular: بطاقة
+                widget: list
+                required: false
+                fields:
+                  - { name: image, label: الصورة, widget: image }
+                  - { name: name_ar, label: اسم المنتج بالعربية, widget: string }
+                  - { name: name_en, label: اسم المنتج بالإنجليزية, widget: string, required: false }
+              - name: unbox
+                label: "علبة يفتحها الزائر بيده (فيديو يبدأ بعلبة مغلقة)"
+                widget: object
+                collapsed: true
+                required: false
+                fields:
+                  - { name: video, label: "الفيديو MP4 مربع", widget: file, required: false }
+                  - { name: poster, label: "صورة أول لقطة", widget: image, required: false }
+                  - { name: open_at, label: "ثانية ظهور ما بداخل العلبة", widget: number, value_type: float, required: false }
+                  - { name: title_ar, label: "العنوان قبل الفتح بالعربية", widget: string, required: false }
+                  - { name: title_en, label: "العنوان قبل الفتح بالإنجليزية", widget: string, required: false }
+                  - { name: text_ar, label: "النص قبل الفتح بالعربية", widget: text, required: false }
+                  - { name: text_en, label: "النص قبل الفتح بالإنجليزية", widget: text, required: false }
+                  - { name: after_title_ar, label: "العنوان بعد الفتح بالعربية", widget: string, required: false }
+                  - { name: after_title_en, label: "العنوان بعد الفتح بالإنجليزية", widget: string, required: false }
+                  - { name: after_text_ar, label: "النص بعد الفتح بالعربية", widget: text, required: false }
+                  - { name: after_text_en, label: "النص بعد الفتح بالإنجليزية", widget: text, required: false }
+              - name: walk
+                label: "جولة يمشي فيها الزائر (المكان الأول رقمه 0)"
+                label_singular: مكان
+                widget: list
+                required: false
+                fields:
+                  - { name: image, label: "الصورة (أفقية 16×9)", widget: image }
+                  - { name: name_ar, label: الاسم بالعربية, widget: string }
+                  - { name: name_en, label: الاسم بالإنجليزية, widget: string, required: false }
+                  - { name: note_ar, label: الشرح بالعربية, widget: text, required: false }
+                  - { name: note_en, label: الشرح بالإنجليزية, widget: text, required: false }
+                  - { name: focus, label: "أين ينظر الهاتف أولاً؟ من 0 (يسار) إلى 100 (يمين)", widget: number, value_type: float, required: false }
+                  - name: spots
+                    label: الدوائر التي يضغطها الزائر
+                    label_singular: دائرة
+                    widget: list
+                    required: false
+                    fields:
+                      - { name: x, label: "المكان من اليسار %", widget: number, value_type: float }
+                      - { name: y, label: "المكان من الأعلى %", widget: number, value_type: float }
+                      - { name: to, label: "رقم المكان الذي تنقل إليه", widget: number, value_type: int }
+                      - { name: label_ar, label: الاسم بالعربية, widget: string }
+                      - { name: label_en, label: الاسم بالإنجليزية, widget: string, required: false }
+              - { name: film_title_ar, label: "عنوان الفيلم بالعربية (اختياري)", widget: string, required: false }
+              - { name: film_title_en, label: "عنوان الفيلم بالإنجليزية (اختياري)", widget: string, required: false }
+              - { name: identity_title_ar, label: "عنوان صور الهوية بالعربية (اختياري)", widget: string, required: false }
+              - { name: identity_title_en, label: "عنوان صور الهوية بالإنجليزية (اختياري)", widget: string, required: false }
+              - { name: identity_text_ar, label: "نص صور الهوية بالعربية (اختياري)", widget: text, required: false }
+              - { name: identity_text_en, label: "نص صور الهوية بالإنجليزية (اختياري)", widget: text, required: false }
+              - { name: palette, label: "ألوان الهوية (مثال: #EEBF58 #4B2512 #190803)", widget: string, required: false }
               - name: logo
                 label: "الشعار الذي يُخاط أمام الزائر"
                 widget: object

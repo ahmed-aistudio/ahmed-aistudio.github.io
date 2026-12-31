@@ -168,61 +168,86 @@
       ],
       "kind": "concept",
       "layout": "",
-      "summary_ar": "علامة شوكولاتة فاخرة صنعتها من الصفر حتى الإعلان: الشعار والألوان والتغليف، ثم صور المنتجات وفيلم إعلاني يُبرز لمعان الشوكولاتة وفخامة العلبة.",
-      "summary_en": "A luxury chocolate brand built from scratch to the ad: logo, colours and packaging, then product photography and an ad film that bring out the gloss of the chocolate and the richness of the box.",
-      "deliverables_ar": "شعار وهوية بصرية، تصميم التغليف، صور منتجات، فيلم إعلاني",
-      "deliverables_en": "Logo and identity, packaging design, product photos, ad film",
+      "summary_ar": "علامة شوكولاتة صنعتها من الصفر: الشعار والألوان والتغليف، ثم فيلم إعلاني يجعلك تشتهيها قبل أن تراها كلها.",
+      "summary_en": "A chocolate brand built from nothing: logo, colours and packaging, then an ad film that makes you want it before you have seen all of it.",
+      "deliverables_ar": "شعار وهوية بصرية، تصميم التغليف، صور منتجات، فيلمان إعلانيان",
+      "deliverables_en": "Logo and identity, packaging design, product photos, two ad films",
       "video": "/uploads/mochi-film.mp4",
       "poster": "/uploads/mochi-film-poster.webp",
-      "cover": "/uploads/mochi-gold.webp",
-      "cover_caption_ar": "شوكولاتة على الذهب",
-      "cover_caption_en": "Chocolates on gold",
+      "cover": "/uploads/mo-logo.webp",
+      "cover_caption_ar": "الشعار",
+      "cover_caption_en": "The logo",
       "before": "",
+      "unbox": {
+        "video": "/uploads/mo-unbox.mp4",
+        "poster": "/uploads/mo-unbox.webp",
+        "open_at": 1.8,
+        "title_ar": "لا تُفتح إلا بيدك",
+        "title_en": "It only opens with your hand",
+        "text_ar": "أنت الآن تريد أن تعرف ماذا بداخلها. هذا الفضول هو نصف البيع.",
+        "text_en": "Right now you want to know what is inside. That curiosity is half the sale.",
+        "after_title_ar": "هذه اللحظة هي ما يشتريه الناس",
+        "after_title_en": "This moment is what people buy",
+        "after_text_ar": "قبل الطعم وقبل السعر، هناك لحظة الفتح. صممت الشعار والعلبة والفيلم كله من أجلها.",
+        "after_text_en": "Before the taste and before the price, there is the moment it opens. I designed the logo, the box and the whole film for it."
+      },
+      "film_title_ar": "ثم أول قضمة",
+      "film_title_en": "Then the first bite",
+      "palette": "#EEBF58 #4B2512 #190803",
+      "identity_title_ar": "علامة كاملة من حرف واحد",
+      "identity_title_en": "A whole brand from one letter",
+      "identity_text_ar": "حرف M وحبة كاكاو. من هذا الشعار خرج كل شيء: الأكياس والأكواب والعلب ولوحات الشارع.",
+      "identity_text_en": "The letter M and a cocoa pod. Everything came out of that mark: bags, cups, boxes and street billboards.",
       "gallery": [
         {
-          "image": "/uploads/mochi-identity.webp",
-          "caption_ar": "عناصر الهوية",
-          "caption_en": "Identity set"
+          "image": "/uploads/mo-bags.webp",
+          "caption_ar": "أكياس التسوق",
+          "caption_en": "Shopping bags"
         },
         {
-          "image": "/uploads/mochi-truffles.webp",
+          "image": "/uploads/mo-cups.webp",
+          "caption_ar": "الأكواب",
+          "caption_en": "Cups"
+        },
+        {
+          "image": "/uploads/mo-roses.webp",
+          "caption_ar": "ورود الشوكولاتة في العلبة",
+          "caption_en": "Chocolate roses in the box"
+        },
+        {
+          "image": "/uploads/mo-street.webp",
+          "caption_ar": "لوحة في الشارع",
+          "caption_en": "Street billboard"
+        },
+        {
+          "image": "/uploads/mo-mall.webp",
+          "caption_ar": "شاشة في المول",
+          "caption_en": "Mall screen"
+        },
+        {
+          "image": "/uploads/mo-rose.webp",
+          "caption_ar": "وردة شوكولاتة عن قرب",
+          "caption_en": "A chocolate rose up close"
+        },
+        {
+          "image": "/uploads/mo-tray.webp",
           "caption_ar": "تشكيلة الترافل",
           "caption_en": "Truffle selection"
         },
         {
-          "image": "/uploads/mochi-open-box.webp",
-          "caption_ar": "العلبة مفتوحة",
-          "caption_en": "Open box"
+          "image": "/uploads/mo-open.webp",
+          "caption_ar": "العلبة الفاخرة",
+          "caption_en": "The gift box"
         },
         {
-          "image": "/uploads/mochi-box-marble.webp",
-          "caption_ar": "العلبة على الرخام",
-          "caption_en": "Box on marble"
+          "image": "/uploads/mo-silk.webp",
+          "caption_ar": "على الحرير",
+          "caption_en": "On silk"
         },
         {
-          "image": "/uploads/mochi-macro.webp",
-          "caption_ar": "لقطة ماكرو",
-          "caption_en": "Macro shot"
-        },
-        {
-          "image": "/uploads/mochi-logo-scene.webp",
-          "caption_ar": "الشعار في مشهد",
-          "caption_en": "Logo scene"
-        },
-        {
-          "image": "/uploads/mochi-board.webp",
-          "caption_ar": "لوحة الهوية",
-          "caption_en": "Identity board"
-        },
-        {
-          "image": "/uploads/mochi-colors.webp",
-          "caption_ar": "ألوان العلامة",
-          "caption_en": "Brand colours"
-        },
-        {
-          "image": "/uploads/mochi-post.webp",
-          "caption_ar": "منشور سوشال ميديا",
-          "caption_en": "Social post"
+          "image": "/uploads/mo-macro.webp",
+          "caption_ar": "قطع تحمل الاسم",
+          "caption_en": "Pieces that carry the name"
         }
       ],
       "youtube": ""
@@ -239,8 +264,8 @@
       "layout": "",
       "summary_ar": "علامة حقائب تُصنع باليد، غرزة بعد غرزة. صممت لها الشعار، وأخذت صور الجوال ووضعت كل حقيبة في العالم الذي تستحقه.",
       "summary_en": "A brand of handbags made by hand, stitch by stitch. I designed its logo, took the phone photos and put every bag in the world it deserves.",
-      "deliverables_ar": "شعار وهوية بصرية، صور منتجات، صور حملة، بطاقة العلامة",
-      "deliverables_en": "Logo and identity, product photos, campaign images, brand card",
+      "deliverables_ar": "شعار وهوية بصرية، صور منتجات، بطاقات تفاصيل، صور حملة",
+      "deliverables_en": "Logo and identity, product photos, product detail cards, campaign images",
       "video": "",
       "poster": "",
       "cover": "/uploads/sy-corridor.webp",
@@ -310,6 +335,28 @@
           "name_en": "Striped tote"
         }
       ],
+      "cards": [
+        {
+          "image": "/uploads/sy-card-patchwork.webp",
+          "name_ar": "حقيبة المربعات",
+          "name_en": "Patchwork bag"
+        },
+        {
+          "image": "/uploads/sy-card-shoulder.webp",
+          "name_ar": "حقيبة الكتف",
+          "name_en": "Shoulder bag"
+        },
+        {
+          "image": "/uploads/sy-card-stripe.webp",
+          "name_ar": "المخططة العسلية",
+          "name_en": "Honey tote"
+        },
+        {
+          "image": "/uploads/sy-card-sand.webp",
+          "name_ar": "المخططة الرملية",
+          "name_en": "Sand tote"
+        }
+      ],
       "logo": {
         "mark": "/uploads/sy-logo.webp",
         "frame": "/uploads/sy-logo-frame.webp",
@@ -345,55 +392,176 @@
     },
     {
       "title": "LAVORO",
+      "title_en": "",
+      "slug": "lavoro",
       "category": [
         "brand"
       ],
-      "summary_ar": "علامة أزياء رجالية: شعار بنجمة ذهبية، وهوية متكاملة، وصور منتجات، وحملة إعلانية على اللوحات.",
-      "summary_en": "A menswear label: a logo with a gold star, a complete identity, product photography and a billboard campaign.",
-      "cover": "/uploads/lavoro-collection.webp",
-      "cover_caption_ar": "المجموعة",
-      "cover_caption_en": "The collection",
-      "gallery": [
-        {
-          "image": "/uploads/lavoro-logo.webp",
-          "caption_ar": "الشعار",
-          "caption_en": "Logo"
-        },
-        {
-          "image": "/uploads/lavoro-embroidery.webp",
-          "caption_ar": "الشعار مطرزاً",
-          "caption_en": "Embroidered logo"
-        },
-        {
-          "image": "/uploads/lavoro-still-life.webp",
-          "caption_ar": "صورة منتجات",
-          "caption_en": "Product still life"
-        },
-        {
-          "image": "/uploads/lavoro-watch.webp",
-          "caption_ar": "الساعة",
-          "caption_en": "The watch"
-        },
-        {
-          "image": "/uploads/lavoro-lifestyle.webp",
-          "caption_ar": "صورة أسلوب حياة",
-          "caption_en": "Lifestyle shot"
-        },
-        {
-          "image": "/uploads/lavoro-billboards.webp",
-          "caption_ar": "الحملة على اللوحات",
-          "caption_en": "Billboard campaign"
-        }
-      ],
-      "before": "",
-      "video": "",
-      "youtube": "",
-      "title_en": "",
-      "slug": "lavoro",
       "kind": "concept",
       "layout": "",
-      "deliverables_ar": "شعار وهوية متكاملة، صور منتجات، لوحات إعلانية",
-      "deliverables_en": "Logo and full identity, product photos, billboards"
+      "summary_ar": "علامة أزياء رجالية صممتها من الصفر. لم أتوقف عند الشعار، بل بنيت لها متجراً كاملاً تستطيع أن تمشي فيه الآن.",
+      "summary_en": "A menswear brand designed from nothing. I did not stop at the logo: I built it a whole shop that you can walk through right now.",
+      "deliverables_ar": "شعار وهوية متكاملة، تصميم المتجر، صور منتجات، صور حملة",
+      "deliverables_en": "Logo and full identity, shop design, product photos, campaign images",
+      "video": "",
+      "poster": "",
+      "cover": "/uploads/lv-coat.webp",
+      "cover_caption_ar": "صورة الحملة",
+      "cover_caption_en": "Campaign shot",
+      "before": "",
+      "walk": [
+        {
+          "image": "/uploads/lv-street.webp",
+          "name_ar": "الشارع، وقت الغروب",
+          "name_en": "The street, at dusk",
+          "note_ar": "هذا المتجر غير موجود في أي مدينة. ومع ذلك، بابه مفتوح لك.",
+          "note_en": "This shop does not exist in any city. Its door is open to you anyway.",
+          "focus": 53,
+          "spots": [
+            {
+              "x": 53.3,
+              "y": 57,
+              "to": 1,
+              "label_ar": "ادخل المتجر",
+              "label_en": "Walk in"
+            }
+          ]
+        },
+        {
+          "image": "/uploads/lv-shop.webp",
+          "name_ar": "داخل المتجر",
+          "name_en": "Inside the shop",
+          "note_ar": "انظر حولك، واضغط أي دائرة تلفت نظرك.",
+          "note_en": "Look around and tap any circle that catches your eye.",
+          "focus": 44,
+          "spots": [
+            {
+              "x": 48.3,
+              "y": 34,
+              "to": 4,
+              "label_ar": "الشعار",
+              "label_en": "The logo"
+            },
+            {
+              "x": 10.5,
+              "y": 80,
+              "to": 3,
+              "label_ar": "الساعات",
+              "label_en": "Watches"
+            },
+            {
+              "x": 24,
+              "y": 55,
+              "to": 2,
+              "label_ar": "القاعة الخاصة",
+              "label_en": "The private room"
+            },
+            {
+              "x": 88,
+              "y": 80,
+              "to": 5,
+              "label_ar": "المجموعة",
+              "label_en": "The collection"
+            }
+          ]
+        },
+        {
+          "image": "/uploads/lv-room.webp",
+          "name_ar": "القاعة الخاصة",
+          "name_en": "The private room",
+          "note_ar": "خشب ونحاس وضوء دافئ. المكان يخبرك أن القطعة غالية قبل أن ترى سعرها.",
+          "note_en": "Wood, brass and warm light. The room tells you the piece is precious before you see its price.",
+          "focus": 52,
+          "spots": [
+            {
+              "x": 37.5,
+              "y": 47,
+              "to": 6,
+              "label_ar": "القطع",
+              "label_en": "The pieces"
+            },
+            {
+              "x": 85,
+              "y": 48,
+              "to": 7,
+              "label_ar": "انظر في المرآة",
+              "label_en": "Look in the mirror"
+            }
+          ]
+        },
+        {
+          "image": "/uploads/lv-watch.webp",
+          "name_ar": "الساعة",
+          "name_en": "The watch",
+          "note_ar": "الذهب في الخلفية يقود عينك إلى مكان واحد: اسم العلامة.",
+          "note_en": "The gold around it leads your eye to one place: the brand name.",
+          "focus": 55,
+          "spots": []
+        },
+        {
+          "image": "/uploads/lv-stitch.webp",
+          "name_ar": "الشعار مطرزاً",
+          "name_en": "The logo, embroidered",
+          "note_ar": "نجمة ذهبية داخل كل حرف O. صغيرة، لكنك ستعرف العلامة منها وحدها.",
+          "note_en": "A gold star inside each O. Small, yet you would know the brand from it alone.",
+          "focus": 48,
+          "spots": []
+        },
+        {
+          "image": "/uploads/lv-table.webp",
+          "name_ar": "المجموعة",
+          "name_en": "The collection",
+          "note_ar": "البدلة والحذاء والساعة بألوان متفاهمة، فتبدو وكأنها تُشترى معاً.",
+          "note_en": "Suit, shoes and watch in colours that agree, so they look like one purchase.",
+          "focus": 50,
+          "spots": []
+        },
+        {
+          "image": "/uploads/lv-pieces.webp",
+          "name_ar": "القطع",
+          "name_en": "The pieces",
+          "note_ar": "من القميص إلى البدلة، كلها تتكلم باللغة نفسها.",
+          "note_en": "From the T-shirt to the suit, they all speak the same language.",
+          "focus": 50,
+          "spots": []
+        },
+        {
+          "image": "/uploads/lv-mirror.webp",
+          "name_ar": "في المرآة",
+          "name_en": "In the mirror",
+          "note_ar": "هنا يتوقف العميل عن رؤية الملابس، ويرى نفسه فيها.",
+          "note_en": "Here the customer stops seeing clothes and sees himself in them.",
+          "focus": 50,
+          "spots": []
+        }
+      ],
+      "identity_title_ar": "وبقية الحكاية في هذه الصور",
+      "identity_title_en": "The rest of the story is in these pictures",
+      "identity_text_ar": "الشعار نفسه على الجدار وعلى الياقة وعلى الساعة، فيتذكره العميل من دون أن يحاول.",
+      "identity_text_en": "The same logo on the wall, the collar and the watch, so the customer remembers it without trying.",
+      "gallery": [
+        {
+          "image": "/uploads/lv-logo.webp",
+          "caption_ar": "الشعار",
+          "caption_en": "The logo"
+        },
+        {
+          "image": "/uploads/lv-water.webp",
+          "caption_ar": "الساعة فوق الماء",
+          "caption_en": "The watch on water"
+        },
+        {
+          "image": "/uploads/lv-collar.webp",
+          "caption_ar": "الاسم على الياقة",
+          "caption_en": "The name on the collar"
+        },
+        {
+          "image": "/uploads/lv-marble.webp",
+          "caption_ar": "تفاصيل الأناقة",
+          "caption_en": "The details"
+        }
+      ],
+      "youtube": ""
     }
   ]
 }
