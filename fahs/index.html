@@ -15,7 +15,7 @@ ol{padding-inline-start:22px}button{width:100%;min-height:60px;border:0;border-r
 </head>
 <body>
 <h1>أي الخوادم تفتح على شبكتك؟</h1>
-<div class="c" id="h"><ol><li>أطفئ الـ VPN الآن، ولا تغلق هذه الصفحة.</li><li>اضغط الزر وانتظر نصف دقيقة تقريباً.</li><li>خذ لقطة شاشة للنتيجة وأرسلها.</li></ol></div>
+<div class="c" id="h"><ol><li>أطفئ الـ VPN الآن، ولا تغلق هذه الصفحة.</li><li>اضغط الزر وانتظر نصف دقيقة تقريباً.</li><li>خذ لقطة شاشة للنتيجة وأرسلها.</li></ol><p style="color:#4b5160;font-size:15px;margin-top:8px">النتيجة تظهر على شاشتك فقط، والصفحة لا تحفظ شيئاً ولا ترسله.</p></div>
 <button id="go">أطفأت الـ VPN، ابدأ الفحص</button>
 <div class="c" id="o" hidden><p id="s"></p><p id="n"></p></div>
 <div class="c" id="l"></div>
@@ -23,18 +23,17 @@ ol{padding-inline-start:22px}button{width:100%;min-height:60px;border:0;border-r
 const T=[
  ["<strong>الإنترنت يعمل؟</strong>","https://www.google.com/generate_204",0],
  ["<strong>موقعك الآن</strong> (GitHub)","https://ahmed-aistudio.github.io/favicon-32.png",0],
- ["<strong>موقعك</strong> (الرابط المجاني في Cloudflare)","https://portfolio.ahmed-aistudio.workers.dev/favicon-32.png",0],
- ["<strong>نطاق خاص على Cloudflare</strong> ١","https://hono.dev/favicon.ico",1],
- ["<strong>نطاق خاص على Cloudflare</strong> ٢","https://unpkg.com/favicon.ico",1],
- ["<strong>نطاق خاص على Cloudflare</strong> ٣","https://www.chess.com/favicon.ico",1],
- ["Cloudflare Pages المجاني","https://example.pages.dev/",2],
- ["GitLab المجاني","https://graphviz.gitlab.io/",2],
- ["Google Firebase المجاني","https://example.web.app/",2],
- ["Google Sites","https://sites.google.com/new",2],
- ["Netlify المجاني","https://example.netlify.app/",2],
- ["Vercel المجاني","https://example.vercel.app/",2],
- ["Render المجاني","https://example.onrender.com/",2],
- ["Surge المجاني","https://example.surge.sh/",2]
+ ["<strong>الرابط المجاني الثاني</strong> (Workers)","https://portfolio.ahmed-aistudio.workers.dev/favicon-32.png",0],
+ ["<strong>مجاني:</strong> Cloudflare Pages","https://ghtrends.pages.dev/",2,"Cloudflare Pages"],
+ ["<strong>مجاني:</strong> Google Firebase","https://example.web.app/",2,"Google Firebase"],
+ ["<strong>مجاني:</strong> GitLab","https://graphviz.gitlab.io/",2,"GitLab"],
+ ["<strong>مجاني:</strong> Hugging Face","https://example.static.hf.space/",2,"Hugging Face"],
+ ["<strong>مجاني:</strong> Render","https://example.onrender.com/",2,"Render"],
+ ["<strong>مجاني:</strong> Netlify","https://example.netlify.app/",2,"Netlify"],
+ ["<strong>مجاني:</strong> Vercel","https://example.vercel.app/",2,"Vercel"],
+ ["<strong>اسم خاص</strong> على Cloudflare (١)","https://hono.dev/favicon.ico",1],
+ ["<strong>اسم خاص</strong> على Cloudflare (٢)","https://unpkg.com/favicon.ico",1],
+ ["<strong>اسم خاص</strong> على Cloudflare (٣)","https://www.chess.com/favicon.ico",1]
 ];
 const $=i=>document.getElementById(i),L=$("l");
 L.innerHTML=T.map((t,k)=>`<div class="r" id="r${k}"><b>${t[0]}</b><i>لم يبدأ</i></div>`).join("");
@@ -52,10 +51,10 @@ $("go").onclick=async()=>{
   const r=new Array(T.length).fill(0);let q=T.map((_,k)=>k);
   await Promise.all([0,1,2,3].map(async()=>{while(q.length){const k=q.shift();r[k]=await one(k)}}));
   b.disabled=false;b.textContent="أعد الفحص";o.hidden=false;
-  const cf=T.map((t,k)=>t[2]===1&&r[k]).filter(Boolean).length,fr=T.map((t,k)=>t[2]===2&&r[k]?t[0]:0).filter(Boolean);
-  if(!r[0]){$("s").textContent="الإنترنت غير متصل";$("n").textContent="تأكد من الشبكة ثم أعد الفحص."}
+  const cf=T.filter((t,k)=>t[2]===1&&r[k]).length,fr=T.filter((t,k)=>t[2]===2&&r[k]).map(t=>t[3]);
+  if(!r[0]&&!cf&&!fr.length){$("s").textContent="الإنترنت غير متصل";$("n").textContent="تأكد من الشبكة ثم أعد الفحص."}
   else if(r[1]&&r[2]){o.className="c w";$("s").textContent="يبدو أن الـ VPN ما زال شغالاً";$("n").textContent="أطفئه ثم اضغط «أعد الفحص». وإذا كان مطفأً فعلاً، أرسل لقطة الشاشة كما هي."}
-  else{$("s").textContent=cf===3?"النطاق الخاص على Cloudflare يفتح عندك":cf?"النطاق الخاص على Cloudflare يفتح أحياناً ("+cf+" من 3)":"النطاق الخاص على Cloudflare لا يفتح عندك";$("n").textContent=(fr.length?"والمجاني الذي يفتح: "+fr.join("، ")+". ":"ولا يفتح أي رابط مجاني. ")+"أرسل لقطة الشاشة الآن."}
+  else{$("s").textContent=fr.length?"يوجد حل مجاني يفتح على شبكتك":cf>1?"يفتح الاسم الخاص على Cloudflare":"لم يفتح أي خيار بشكل ثابت";$("n").textContent=(fr.length?"المجاني الذي فتح: "+fr.join("، ")+". ":"")+(cf?"الاسم الخاص فتح "+cf+" من 3. ":"")+"أرسل لقطة الشاشة الآن."}
   o.scrollIntoView({behavior:"smooth",block:"start"});
 };
 </script>
