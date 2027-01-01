@@ -6,3 +6,6 @@ node_modules
 .wrangler
 .gitlab
 .gitlab-ci.yml
+CLAUDE.md
+.studio
+.gitignore

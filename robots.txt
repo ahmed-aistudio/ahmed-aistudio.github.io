@@ -2,4 +2,4 @@ User-agent: *
 Allow: /
 Disallow: /admin/
 
-Sitemap: https://ahmed-aistudio.github.io/sitemap.xml
+Sitemap: https://ahmed-aistudio.gitlab.io/sitemap.xml
