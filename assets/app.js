@@ -45,6 +45,11 @@ const U={
 }[L];
 const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const P=s=>!s?"":/^https:\/\//.test(s)?s:BASE+String(s).replace(/^\/+/,"");
+/* light copies for tiles and for phones; uploads/s holds them and content/small.json lists them */
+let SML=new Set();const PH=matchMedia("(max-width:760px)").matches;
+const has=u=>SML.has(u.split("/").pop())&&u.includes("uploads/"),sm=u=>has(u)?u.replace("uploads/","uploads/s/").replace(/\.(jpe?g|png)$/i,".webp"):u;
+const pic=u=>has(u)?`src="${esc(sm(u))}" srcset="${esc(sm(u))} 720w, ${esc(u)} 1600w" sizes="(max-width:760px) 230px, 44vw"`:`src="${esc(u)}"`;
+const vid=u=>PH?sm(u):u;
 const txt=(o,k)=>o[k+"_"+L]||o[k+"_ar"]||o[k+"_en"]||"";
 const nm=w=>(L==="en"&&w.title_en)||w.title||"";
 const slug=w=>"w-"+String(w.slug||w.title_en||w.title||"").trim().toLowerCase().replace(/[^\p{L}\p{N}]+/gu,"-").replace(/^-+|-+$/g,"");
@@ -93,21 +98,21 @@ function slides(w){
 const cmpHTML=(s,alt,cls)=>`<div class="cmp ${cls||""}"><img src="${esc(s.before)}" alt="${esc(alt+" — "+U.before)}" loading="lazy"><img class="af" src="${esc(s.src)}" alt="${esc(alt+" — "+U.after)}" loading="lazy"><span class="bar"></span><span class="l1">${U.before}</span><span class="l2">${U.after}</span><input type="range" min="0" max="100" value="50" aria-label="${U.before} / ${U.after}"></div>`;
 function mainHTML(s,w){
   const t=esc(nm(w));
-  if(s.t==="video")return`<div class="mm vid"><video muted loop playsinline preload="none"${s.poster?` poster="${esc(s.poster)}"`:""} aria-label="${t} — ${U.film}"><source src="${esc(s.src)}" type="video/mp4"></video><button class="ib3 snd" type="button" aria-pressed="false">${ICON.snd}<span>${U.snd1}</span></button><button class="ib3 exp" type="button" data-k="0" aria-label="${U.open}">${ICON.exp}</button></div>`;
+  if(s.t==="video")return`<div class="mm vid"><video muted loop playsinline preload="none"${s.poster?` poster="${esc(s.poster)}"`:""} aria-label="${t} — ${U.film}"><source src="${esc(vid(s.src))}" type="video/mp4"></video><button class="ib3 snd" type="button" aria-pressed="false">${ICON.snd}<span>${U.snd1}</span></button><button class="ib3 exp" type="button" data-k="0" aria-label="${U.open}">${ICON.exp}</button></div>`;
   if(s.t==="img"&&s.before)return`<div class="mm">${cmpHTML(s,nm(w),"reveal")}<button class="ib3 exp" type="button" data-k="0" aria-label="${U.open}">${ICON.exp}</button></div>`;
   if(s.t==="yt")return`<button class="mm" type="button" data-k="0" aria-label="${t} — ${U.film}"><img src="${esc(s.src)}" alt="" loading="lazy"><span class="pl">${ICON.play}</span></button>`;
   return`<button class="mm" type="button" data-k="0" aria-label="${t} — ${esc(s.cap)}"><img src="${esc(s.src)}" alt="${t}" loading="lazy"></button>`;
 }
 function tileHTML(s,k,more){
-  const inner=s.before?`<img src="${esc(s.src)}" alt="" loading="lazy"><img class="tb" src="${esc(s.before)}" alt="" loading="lazy"><span class="tl1">${U.before}</span><span class="tl2">${U.after}</span>`
-   :`<img src="${esc(s.t==="video"?s.poster:s.src)}" alt="" loading="lazy">${s.t!=="img"?`<span class="pl">${ICON.play}</span>`:""}`;
+  const inner=s.before?`<img ${pic(s.src)} alt="" loading="lazy"><img class="tb" ${pic(s.before)} alt="" loading="lazy"><span class="tl1">${U.before}</span><span class="tl2">${U.after}</span>`
+   :`<img ${pic(s.t==="video"?s.poster:s.src)} alt="" loading="lazy">${s.t!=="img"?`<span class="pl">${ICON.play}</span>`:""}`;
   return`<button class="tl${s.before?" sp":""}" type="button" data-k="${k}" aria-label="${esc(s.cap)}">${inner}${more?`<span class="mo" dir="ltr">+${more}</span>`:""}</button>`;
 }
 /* wall: one switch flips every phone photo to the finished one */
 function wallHTML(w,s){
   const p=s.filter(x=>x.before),o=s.filter(x=>!x.before&&x.t==="img"),t=esc(nm(w));
   return`<div class="wl"><div class="wl-h"><div><h4>${U.wlT}</h4><p>${U.wlS}</p></div><button class="wl-s" type="button" role="switch" aria-checked="false" aria-label="${U.wl1} / ${U.wl2}"><span>${U.wl1}</span><i aria-hidden="true"></i><span>${U.wl2}</span></button></div><p class="wl-c">${ICON.hand}${U.wlC}</p>
-  <div class="wl-g">${p.map((x,n)=>`<button class="wt" type="button" data-k="${s.indexOf(x)}" style="--i:${n}" aria-label="${esc(x.cap)}"><span class="wf"><img src="${esc(x.before)}" alt="${t} — ${esc(x.cap)} — ${U.before}" loading="lazy"><img src="${esc(x.src)}" alt="${t} — ${esc(x.cap)} — ${U.after}" loading="lazy"></span><em>${esc(x.cap)}</em><u>${ICON.cmp}</u></button>`).join("")}<span class="wl-hd" aria-hidden="true">${ICON.hand}</span></div></div>
+  <div class="wl-g">${p.map((x,n)=>`<button class="wt" type="button" data-k="${s.indexOf(x)}" style="--i:${n}" aria-label="${esc(x.cap)}"><span class="wf"><img ${pic(x.before)} alt="${t} — ${esc(x.cap)} — ${U.before}" loading="lazy"><img ${pic(x.src)} alt="${t} — ${esc(x.cap)} — ${U.after}" loading="lazy"></span><em>${esc(x.cap)}</em><u>${ICON.cmp}</u></button>`).join("")}<span class="wl-hd" aria-hidden="true">${ICON.hand}</span></div></div>
   ${o.map(x=>`<div class="mn"><button class="mn-i" type="button" data-k="${s.indexOf(x)}" aria-label="${esc(x.cap)}"><img src="${esc(x.src)}" alt="${t} — ${esc(x.cap)}" loading="lazy"></button><div><h4>${esc(x.cap)}</h4>${x.text?`<p>${esc(x.text)}</p>`:""}<a class="btn btn-blue" data-msg="work" data-arg="${t}" href="#contact">${U.want}</a></div></div>`).join("")}`;
 }
 function bindWall(el){
@@ -126,7 +131,7 @@ function bindWall(el){
     if(!ok.length)return;const nx=ok.find(x=>x[1]>n)||ok[0];n=nx[1]>=ok[ok.length-1][1]?-1:nx[1];const [t,,r]=nx;
     hd.style.transform=`translate(${r.left-gr.left+r.width*.5}px,${r.top-gr.top+r.height*.52}px)`;hd.classList.add("on");
     setTimeout(()=>{if(seen||!vis)return;hd.classList.add("tap");setTimeout(()=>hd.classList.remove("tap"),720);
-      const im=t.querySelectorAll(".wf img")[el.classList.contains("on")?0:1],pk=document.createElement("span");pk.className="pk";const c=new Image();c.src=im.src;c.alt="";pk.append(c);t.querySelector(".wf").after(pk);setTimeout(()=>pk.remove(),1900)},760);
+      const im=t.querySelectorAll(".wf img")[el.classList.contains("on")?0:1],pk=document.createElement("span");pk.className="pk";const c=new Image();c.src=im.currentSrc||im.src;c.alt="";pk.append(c);t.querySelector(".wf").after(pk);setTimeout(()=>pk.remove(),1900)},760);
   },3400);
 }
 /* story: phone photo -> studio, then the film, then the campaign */
@@ -144,7 +149,7 @@ function storyHTML(w,s){
     <div class="sx-t a"><h4>${ln("before_title",U.stA)}</h4><p>${tx("before_text",U.stAs)}</p><span class="sx-g">${U.go}<i aria-hidden="true">↓</i></span></div>
     <div class="sx-t b"><h4>${ln("after_title",U.stB)}</h4><p>${tx("after_text",U.stBs)}</p><button class="btn sx-h" type="button">${U.hold}</button></div>
   </div></section>
-  ${src.length?`<div class="so"><div class="so-i">${src.map(x=>`<img src="${esc(P(x))}" alt="${U.phone}" loading="lazy">`).join("")}</div><div class="so-t"><h4>${U.srcT}</h4><p>${U.srcS}</p><a class="btn btn-blue" data-msg="ad" href="#contact">${U.srcB}</a></div></div>`:""}
+  ${src.length?`<div class="so"><div class="so-i">${src.map(x=>`<img ${pic(P(x))} alt="${U.phone}" loading="lazy">`).join("")}</div><div class="so-t"><h4>${U.srcT}</h4><p>${U.srcS}</p><a class="btn btn-blue" data-msg="ad" href="#contact">${U.srcB}</a></div></div>`:""}
   ${vid?`<h4 class="sh">${U.filmT}</h4><div class="sf">${mainHTML(vid,w)}</div>`:""}
   ${tiles.length?`<h4 class="sh">${U.adsT}</h4><div class="sg n${Math.min(top.length,4)}">${top.map(cell).join("")}</div>${bot.length?`<div class="sg mix">${bot.map(cell).join("")}</div>`:""}`:""}`;
 }
@@ -178,21 +183,21 @@ function bindStage(el){
 }
 /* worlds: the product holds still, the world around it changes; then the place holds still and the product changes */
 const swapHTML=(a,c,n,x)=>`<div class="sw ${c}"><span class="sw-r" aria-hidden="true"></span>${a.map((p,k)=>`<img src="${esc(P(p.image))}" alt="${esc(txt(p,"name"))}" loading="lazy"${k?"":' style="z-index:1"'}>`).join("")}<button class="sw-n" type="button" aria-label="${n}"></button>${x||""}<button class="ib3 sw-p" type="button" aria-pressed="false" aria-label="${U.pause}" title="${U.pause}">${ICON.pau}</button></div>`;
-const thumb=(p,k)=>`<button type="button" data-w="${k}" aria-pressed="${!k}"><img src="${esc(P(p.image))}" alt="" loading="lazy"><span><b>${esc(txt(p,"name"))}</b>${txt(p,"note")?`<em>${esc(txt(p,"note"))}</em>`:""}</span></button>`;
+const thumb=(p,k)=>`<button type="button" data-w="${k}" aria-pressed="${!k}"><img src="${esc(sm(P(p.image)))}" alt="" loading="lazy"><span><b>${esc(txt(p,"name"))}</b>${txt(p,"note")?`<em>${esc(txt(p,"note"))}</em>`:""}</span></button>`;
 /* product cards: a camera that moves to the answer */
 const CDR=[[0,0,1,1],[.262,.09,.512,.625],[.014,.008,.252,.312],[.014,.346,.252,.622],[.014,.64,.252,.93],[.268,.735,.99,.965]],CDM=[[.51,.02,.99,.7],0,0,0,0,[.622,.735,.995,.965]];
 function cardsHTML(w){
   const c=pics(w.cards);if(!c.length)return"";
-  return`<section class="cd"><div class="sc-h"><h4>${U.cdT}</h4><p>${U.cdS}</p></div><div class="cd-s"><div class="cd-c">${c.map((x,k)=>`<img src="${esc(P(x.image))}" alt="${esc(U.cdZ+" · "+txt(x,"name"))}" loading="lazy"${k?"":' class="on"'}>`).join("")}</div></div>
+  return`<section class="cd"><div class="sc-h"><h4>${U.cdT}</h4><p>${U.cdS}</p></div><div class="cd-s"><div class="cd-c">${c.map((x,k)=>`<img src="${esc(k?sm(P(x.image)):P(x.image))}" data-f="${esc(P(x.image))}" alt="${esc(U.cdZ+" · "+txt(x,"name"))}" loading="lazy"${k?"":' class="on"'}>`).join("")}</div></div>
   <div class="cd-q" role="group">${U.cdQ.map((q,k)=>`<button type="button" data-q="${k}" aria-pressed="${!k}">${q}</button>`).join("")}</div>
-  <div class="cd-l" role="group">${c.map((x,k)=>`<button type="button" data-w="${k}" aria-pressed="${!k}" aria-label="${esc(txt(x,"name"))}"><span><img src="${esc(P(x.image))}" alt="" loading="lazy"></span><b>${esc(txt(x,"name"))}</b></button>`).join("")}</div></section>`;
+  <div class="cd-l" role="group">${c.map((x,k)=>`<button type="button" data-w="${k}" aria-pressed="${!k}" aria-label="${esc(txt(x,"name"))}"><span><img src="${esc(sm(P(x.image)))}" alt="" loading="lazy"></span><b>${esc(txt(x,"name"))}</b></button>`).join("")}</div></section>`;
 }
 function bindCards(el){
   const st=el.querySelector(".cd-s"),cv=el.querySelector(".cd-c"),im=[...cv.children],q=[...el.querySelectorAll("[data-q]")],b=[...el.querySelectorAll("[data-w]")];let cur=0,used=false,tm=0,t2=0;
   const view=r=>{const W=st.clientWidth,H=st.clientHeight,h=W*.7467,s=Math.min(W/((r[2]-r[0])*W),H/((r[3]-r[1])*h))*(r[2]-r[0]>.99?1:.95);const c=(m,L,t)=>t<=L?(L-t)/2:Math.min(0,Math.max(L-t,m));cv.style.transform=`translate(${c(W/2-(r[0]+r[2])/2*W*s,W,W*s)}px,${c(H/2-(r[1]+r[3])/2*h*s,H,h*s)}px) scale(${s})`};
   const go=k=>{cur=k;clearTimeout(t2);const m=st.clientWidth/st.clientHeight<1.1;view(m&&CDM[k]||CDR[k]);if(m&&k===5)t2=setTimeout(()=>view([.265,.735,.638,.965]),2600);q.forEach((x,i)=>x.setAttribute("aria-pressed",String(i===k)))};
   q.forEach((x,k)=>x.addEventListener("click",()=>{used=true;clearTimeout(tm);go(k)}));
-  b.forEach((x,k)=>x.addEventListener("click",()=>{used=true;clearTimeout(tm);b.forEach((y,i)=>y.setAttribute("aria-pressed",String(i===k)));im.forEach((y,i)=>y.classList.toggle("on",i===k))}));
+  b.forEach((x,k)=>x.addEventListener("click",()=>{used=true;clearTimeout(tm);b.forEach((y,i)=>y.setAttribute("aria-pressed",String(i===k)));const y=im[k];if(y.getAttribute("src")!==y.dataset.f){const f=new Image();f.onload=()=>{y.src=y.dataset.f};f.src=y.dataset.f}im.forEach((y,i)=>y.classList.toggle("on",i===k))}));
   new ResizeObserver(()=>{cv.style.transition="none";go(cur);void cv.offsetWidth;cv.style.transition=""}).observe(st);
   if(!RM)new IntersectionObserver((e,o)=>{if(!e[0].isIntersecting)return;o.disconnect();let k=0;const nx=()=>{if(used)return;k=(k+1)%5;go(k);if(k)tm=setTimeout(nx,2500)};tm=setTimeout(nx,1500)},{threshold:.6}).observe(st);
 }
@@ -207,7 +212,7 @@ const hexes=w=>String(w.palette||"").match(/#[0-9a-f]{6}/gi)||[];
 /* unboxing: the visitor's own tap opens it */
 function unboxHTML(w,s){
   const u=w.unbox,t=esc(nm(w)),film=s.find(x=>x.t!=="img"&&!x.in),rest=s.filter(x=>x!==film&&!x.in),x=(k,d)=>esc(txt(u,k)||d);
-  return`<section class="ub"><div class="ub-g"><div class="ub-v"><video playsinline preload="none" poster="${esc(P(u.poster))}" src="${esc(P(u.video))}" aria-label="${t}"></video><button class="ub-o" type="button" aria-label="${U.ubB}"><i aria-hidden="true"></i>${ICON.hand}</button><button class="ib3 snd" type="button" aria-pressed="true">${ICON.snd}<span>${U.snd0}</span></button></div>
+  return`<section class="ub"><div class="ub-g"><div class="ub-v"><video playsinline preload="none" poster="${esc(P(u.poster))}" src="${esc(vid(P(u.video)))}" aria-label="${t}"></video><button class="ub-o" type="button" aria-label="${U.ubB}"><i aria-hidden="true"></i>${ICON.hand}</button><button class="ib3 snd" type="button" aria-pressed="true">${ICON.snd}<span>${U.snd0}</span></button></div>
   <div class="ub-t"><div class="ub-a"><h4>${x("title",U.ubA)}</h4><p>${x("text",U.ubAs)}</p></div><div class="ub-b"><h4>${x("after_title",U.ubC)}</h4><p>${x("after_text",U.ubCs)}</p></div><button class="btn ub-x" type="button">${U.ubB}</button></div></div></section>
   ${film?`<h4 class="sh">${esc(txt(w,"film_title")||U.filmT)}</h4><div class="sf">${mainHTML(film,w).replace(/data-k="0"/g,`data-k="${s.indexOf(film)}"`)}</div>`:""}
   ${rest.length?`<div class="sh2"><h4>${esc(txt(w,"identity_title")||U.idT)}</h4>${txt(w,"identity_text")?`<p>${esc(txt(w,"identity_text"))}</p>`:""}</div>${rowsHTML(rest,s,hexes(w))}`:""}`;
@@ -378,7 +383,7 @@ function show(){
   const s=cur[idx];
   if(s.t==="img"&&s.before){stage.innerHTML=`<div class="lcmp"><img src="${esc(s.src)}" alt="${esc(title+" — "+U.after)}"><img class="bf" src="${esc(s.before)}" alt="${esc(title+" — "+U.before)}"><span class="bar"></span><span class="l1">${U.before}</span><span class="l2">${U.after}</span><input type="range" min="0" max="100" value="50" aria-label="${U.before} / ${U.after}"><span class="tip">${U.drag}</span></div>`;const c=stage.querySelector(".lcmp"),r=c.querySelector("input"),im=c.querySelector("img");const f=()=>c.style.setProperty("--p",r.value+"%");r.addEventListener("input",()=>{c.classList.add("used");f()});f();demo(c,r,f);const fit=()=>requestAnimationFrame(()=>fitCmp(c,im));if(im.complete)fit();else im.onload=fit}
   else if(s.t==="img")stage.innerHTML=`<img src="${esc(s.src)}" alt="${esc(title+" — "+s.cap)}">`;
-  else if(s.t==="video")stage.innerHTML=`<video src="${esc(s.src)}"${s.poster?` poster="${esc(s.poster)}"`:""} controls autoplay playsinline preload="metadata"></video>`;
+  else if(s.t==="video")stage.innerHTML=`<video src="${esc(vid(s.src))}"${s.poster?` poster="${esc(s.poster)}"`:""} controls autoplay playsinline preload="metadata"></video>`;
   else stage.innerHTML=`<iframe src="https://www.youtube-nocookie.com/embed/${esc(s.id)}?autoplay=1" title="${esc(title)}" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen></iframe>`;
   lbT.textContent=title+(s.cap&&s.cap!==title?" · "+s.cap:"");lbC.textContent=(idx+1)+" / "+cur.length;
   $("lbP").hidden=$("lbN").hidden=cur.length<2;
@@ -437,7 +442,13 @@ new IntersectionObserver(es=>es.forEach(x=>dock.classList.toggle("on",!x.isInter
 /* data */
 fetch(P("content/hook.json"),{cache:"no-cache"}).then(r=>r.ok?r.json():0).then(d=>{const r=d&&(d.rounds||[]).filter(x=>x&&x.before&&x.after);if(r&&r.length){HK.r=r;$("hkD").innerHTML=r.map(()=>"<i></i>").join("");if(!HK.done&&HK.i===0&&!HK.log.length)hkSet(0)}}).catch(()=>{});
 const get=u=>fetch(P(u),{cache:"no-cache"}).then(r=>{if(!r.ok)throw 0;return r.json()});
-Promise.allSettled([get("content/works.json"),get("content/settings.json")]).then(([w,s])=>{
+/* some servers send a film only as one piece and Safari refuses that: fetch it whole and play it from memory */
+document.addEventListener("error",e=>{
+  const t=e.target,v=t.tagName==="SOURCE"?t.parentNode:t.tagName==="VIDEO"?t:0;if(!v||v.tagName!=="VIDEO"||v.dataset.mem)return;const u=t.src;if(!/\.mp4/.test(u))return;v.dataset.mem=1;
+  fetch(u).then(r=>r.ok?r.blob():0).then(b=>{if(!b)return;if(t!==v)t.remove();v.src=URL.createObjectURL(new Blob([b],{type:"video/mp4"}));v.load();const r=v.getBoundingClientRect();if(!v.closest(".ub")&&r.top<innerHeight&&r.bottom>0){const p=v.play();if(p)p.catch(()=>{})}}).catch(()=>{});
+},true);
+Promise.allSettled([get("content/works.json"),get("content/settings.json"),get("content/small.json")]).then(([w,s,m])=>{
+  if(m.status==="fulfilled"&&Array.isArray(m.value))SML=new Set(m.value);
   if(w.status==="fulfilled")W=(w.value.works||[]).filter(x=>x&&x.title);
   if(s.status==="fulfilled")S=s.value||{};
   if(S.photo){const ph=document.querySelector(".ph");if(ph){const im=new Image();im.className="photo";im.alt=L==="ar"?"أحمد":"Ahmed";im.onload=()=>ph.classList.add("has");im.src=P(S.photo);ph.append(im)}}

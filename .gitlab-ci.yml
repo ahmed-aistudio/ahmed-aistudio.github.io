@@ -1,0 +1,17 @@
+# GitLab shows the website at <username>.gitlab.io
+# The source stays on GitHub: every run takes the newest copy from there.
+image: alpine:3.20
+
+variables:
+  GIT_STRATEGY: none
+
+pages:
+  stage: deploy
+  script:
+    - apk add --no-cache git libwebp-tools jq
+    - git clone --quiet --depth 1 https://github.com/ahmed-aistudio/ahmed-aistudio.github.io.git site
+    - sh site/.gitlab/publish.sh site public "$CI_PAGES_URL"
+  artifacts:
+    paths:
+      - public
+    expire_in: 1 day
