@@ -128,6 +128,9 @@ collections:
                   - { name: video, label: "الفيديو MP4 مربع", widget: file, required: false }
                   - { name: poster, label: "صورة أول لقطة", widget: image, required: false }
                   - { name: open_at, label: "ثانية ظهور ما بداخل العلبة", widget: number, value_type: float, required: false }
+                  - { name: video2, label: "فيديو ثانٍ من زاوية أخرى (يظهر في الفتحة الثانية)", widget: file, required: false }
+                  - { name: poster2, label: "صورة أول لقطة للفيديو الثاني", widget: image, required: false }
+                  - { name: open_at2, label: "ثانية ظهور ما بداخل العلبة في الفيديو الثاني", widget: number, value_type: float, required: false }
                   - { name: title_ar, label: "العنوان قبل الفتح بالعربية", widget: string, required: false }
                   - { name: title_en, label: "العنوان قبل الفتح بالإنجليزية", widget: string, required: false }
                   - { name: text_ar, label: "النص قبل الفتح بالعربية", widget: text, required: false }
@@ -136,6 +139,31 @@ collections:
                   - { name: after_title_en, label: "العنوان بعد الفتح بالإنجليزية", widget: string, required: false }
                   - { name: after_text_ar, label: "النص بعد الفتح بالعربية", widget: text, required: false }
                   - { name: after_text_en, label: "النص بعد الفتح بالإنجليزية", widget: text, required: false }
+              - name: shots
+                label: "فيلم بلقطات يشرح سبب كل لقطة"
+                widget: object
+                collapsed: true
+                required: false
+                fields:
+                  - { name: video, label: "الفيلم MP4", widget: file, required: false }
+                  - { name: poster, label: "صورة أول لقطة", widget: image, required: false }
+                  - { name: title_ar, label: العنوان بالعربية, widget: string, required: false }
+                  - { name: title_en, label: العنوان بالإنجليزية, widget: string, required: false }
+                  - { name: text_ar, label: النص بالعربية, widget: text, required: false }
+                  - { name: text_en, label: النص بالإنجليزية, widget: text, required: false }
+                  - name: list
+                    label: اللقطات
+                    label_singular: لقطة
+                    widget: list
+                    required: false
+                    fields:
+                      - { name: at, label: "تبدأ عند الثانية", widget: number, value_type: float }
+                      - { name: to, label: "تنتهي عند الثانية", widget: number, value_type: float, required: false }
+                      - { name: image, label: "صورة صغيرة للقطة", widget: image }
+                      - { name: label_ar, label: اسم اللقطة بالعربية, widget: string }
+                      - { name: label_en, label: اسم اللقطة بالإنجليزية, widget: string, required: false }
+                      - { name: note_ar, label: سبب اللقطة بالعربية, widget: text }
+                      - { name: note_en, label: سبب اللقطة بالإنجليزية, widget: text, required: false }
               - name: walk
                 label: "جولة يمشي فيها الزائر (المكان الأول رقمه 0)"
                 label_singular: مكان

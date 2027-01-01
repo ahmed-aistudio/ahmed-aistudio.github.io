@@ -170,8 +170,8 @@
       "layout": "",
       "summary_ar": "علامة شوكولاتة صنعتها من الصفر: الشعار والألوان والتغليف، ثم فيلم إعلاني يجعلك تشتهيها قبل أن تراها كلها.",
       "summary_en": "A chocolate brand built from nothing: logo, colours and packaging, then an ad film that makes you want it before you have seen all of it.",
-      "deliverables_ar": "شعار وهوية بصرية، تصميم التغليف، صور منتجات، فيلمان إعلانيان",
-      "deliverables_en": "Logo and identity, packaging design, product photos, two ad films",
+      "deliverables_ar": "شعار وهوية بصرية، تصميم التغليف، صور منتجات، أربعة أفلام إعلانية",
+      "deliverables_en": "Logo and identity, packaging design, product photos, four ad films",
       "video": "/uploads/mochi-film.mp4",
       "poster": "/uploads/mochi-film-poster.webp",
       "cover": "/uploads/mo-logo.webp",
@@ -189,7 +189,65 @@
         "after_title_ar": "هذه اللحظة هي ما يشتريه الناس",
         "after_title_en": "This moment is what people buy",
         "after_text_ar": "قبل الطعم وقبل السعر، هناك لحظة الفتح. صممت الشعار والعلبة والفيلم كله من أجلها.",
-        "after_text_en": "Before the taste and before the price, there is the moment it opens. I designed the logo, the box and the whole film for it."
+        "after_text_en": "Before the taste and before the price, there is the moment it opens. I designed the logo, the box and the whole film for it.",
+        "video2": "/uploads/mo-unbox-2.mp4",
+        "poster2": "/uploads/mo-unbox-2.webp",
+        "open_at2": 2.1
+      },
+      "shots": {
+        "video": "/uploads/mo-pieces.mp4",
+        "poster": "/uploads/mo-pieces.webp",
+        "title_ar": "خمس لقطات، ولكل لقطة سبب",
+        "title_en": "Five shots, and a reason for each",
+        "text_ar": "فيلم قصير داخل العلبة. لا توجد فيه لقطة للزينة، كل واحدة تقربك خطوة من الشراء.",
+        "text_en": "A short film inside the box. No shot is there for decoration; each one brings you a step closer to buying.",
+        "list": [
+          {
+            "at": 0,
+            "to": 1.3,
+            "image": "/uploads/mo-shot-1.webp",
+            "label_ar": "العلبة.",
+            "label_en": "The box.",
+            "note_ar": "تعرف الاسم أولاً، فتتذكره عندما تجوع.",
+            "note_en": "You learn the name first, so you remember it when you are hungry."
+          },
+          {
+            "at": 1.4,
+            "to": 2.35,
+            "image": "/uploads/mo-shot-2.webp",
+            "label_ar": "الكراميل.",
+            "label_en": "The caramel.",
+            "note_ar": "اقتراب مفاجئ، فتنسى العلبة وتبدأ تتخيل الطعم.",
+            "note_en": "A sudden close-up. You forget the box and start to imagine the taste."
+          },
+          {
+            "at": 2.43,
+            "to": 3.25,
+            "image": "/uploads/mo-shot-3.webp",
+            "label_ar": "المكسرات.",
+            "label_en": "The nuts.",
+            "note_ar": "قوام تكاد تسمع قرمشته وأنت تنظر إليه.",
+            "note_en": "A texture you can almost hear crunch while you look at it."
+          },
+          {
+            "at": 3.33,
+            "to": 4.04,
+            "image": "/uploads/mo-shot-4.webp",
+            "label_ar": "الخطوط الدقيقة.",
+            "label_en": "The fine lines.",
+            "note_ar": "تفصيل صغير يقول إن أحداً اهتم، وهذا ما يرفع السعر.",
+            "note_en": "A small detail that says someone cared, and that is what raises the price."
+          },
+          {
+            "at": 4.32,
+            "to": 5.04,
+            "image": "/uploads/mo-shot-5.webp",
+            "label_ar": "السكب.",
+            "label_en": "The pour.",
+            "note_ar": "يأتي في آخر الفيلم، عندما تصبح جاهزاً لتقول: أريدها.",
+            "note_en": "It comes at the end, when you are ready to say: I want it."
+          }
+        ]
       },
       "film_title_ar": "ثم أول قضمة",
       "film_title_en": "Then the first bite",

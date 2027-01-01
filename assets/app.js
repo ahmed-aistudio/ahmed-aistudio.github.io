@@ -14,7 +14,7 @@ const U={
   wdT:"منتج واحد. وكل صورة تقول شيئاً آخر.",wdS:"المنتج لم يتغير، العالم حوله هو الذي تغيّر. اضغط الصورة، ولاحظ كيف يتغير إحساسك به.",wdN:"العالم التالي",wdC:"قارنها بصورة الجوال",pause:"إيقاف التبديل",resume:"تشغيل التبديل",
   scT:"والآن العكس: المكان ثابت، والمنتج يتبدل",scS:"المكان نفسه والضوء نفسه لكل قطعة، فيبدو المتجر كله علامة واحدة. اضغط الصورة لتبدّلها.",scN:"القطعة التالية",cpT:"ومن الصورة إلى الحملة",loT:"والشعار يُخاط أمامك",loB:"أريد شعاراً لعلامتي",loR:"أعد الخياطة",
   cdT:"قبل أن تسأل، الصورة تجيب",cdS:"كم حجمها؟ ما خامتها؟ صممت لكل حقيبة بطاقة تجيب عن أسئلة المشترية في نظرة واحدة. اضغط أي سؤال، وشاهد جوابه.",cdQ:["البطاقة كاملة","كم حجمها؟","ما خامتها؟","كيف سحابها؟","هل الحزام متين؟","لماذا هذه الحقيبة؟"],cdZ:"بطاقات المنتجات",
-  ubA:"لا تُفتح إلا بيدك",ubAs:"أنت الآن تريد أن تعرف ماذا بداخلها. هذا الفضول هو نصف البيع.",ubB:"افتح العلبة",ubC:"هذه اللحظة هي ما يشتريه الناس",ubCs:"قبل الطعم وقبل السعر، هناك لحظة الفتح.",ubD:"افتحها مرة أخرى",idT:"وهذه بقية الهوية",hex:"نُسخ رمز اللون",
+  ubA:"لا تُفتح إلا بيدك",ubAs:"أنت الآن تريد أن تعرف ماذا بداخلها. هذا الفضول هو نصف البيع.",ubB:"افتح العلبة",ubC:"هذه اللحظة هي ما يشتريه الناس",ubCs:"قبل الطعم وقبل السعر، هناك لحظة الفتح.",ubD:"افتحها مرة أخرى",ubE:"افتحها من زاوية أخرى",shT:"كل لقطة لها سبب",shS:"اضغط أي لقطة لتعرف سببها.",shA:"شغّل الفيلم كاملاً",idT:"وهذه بقية الهوية",hex:"نُسخ رمز اللون",
   wkB:"رجوع",wkD:"اسحب الصورة لتنظر حولك",wkN:(a,b)=>`زرت ${a} من ${b}`,wkE:"أكملت الجولة. لم يُبنَ شيء من هذا في الواقع.",wkC:"أريد علامة مثلها",
   srcT:"كل شيء بدأ بهذه الصور",srcS:"صور جوال عادية، في يد عادية. أرسل لي مثلها لمنتجك، وأريك ما الذي يمكن أن يصير إليه.",srcB:"أرسل صور منتجي",filmT:"ثم جعلتها تتحرك",adsT:"ثم صارت حملة كاملة",
   phone:"صورة الجوال الأصلية",empty:"تُضاف الأعمال قريباً.",prevR:"السابق",nextR:"التالي",
@@ -34,7 +34,7 @@ const U={
   wdT:"One product. Every picture says something else.",wdS:"The product never changed, only the world around it. Tap the picture and notice how your feeling about it changes.",wdN:"Next world",wdC:"Compare with the phone photo",pause:"Pause",resume:"Play",
   scT:"Now the other way round: the place stays, the product changes",scS:"The same place and the same light for every piece, so the whole shop looks like one brand. Tap the picture to swap it.",scN:"Next piece",cpT:"From a picture to a campaign",loT:"And the logo is stitched in front of you",loB:"I want a logo for my brand",loR:"Stitch it again",
   cdT:"The picture answers before they ask",cdS:"How big is it? What is it made of? I designed a card for every bag that answers the buyer at a glance. Tap a question and watch the answer.",cdQ:["The whole card","How big is it?","What is it made of?","How is the zip?","Is the strap strong?","Why this bag?"],cdZ:"Product cards",
-  ubA:"It only opens with your hand",ubAs:"Right now you want to know what is inside. That curiosity is half the sale.",ubB:"Open the box",ubC:"This moment is what people buy",ubCs:"Before the taste and before the price, there is the moment it opens.",ubD:"Open it again",idT:"And the rest of the identity",hex:"Colour code copied",
+  ubA:"It only opens with your hand",ubAs:"Right now you want to know what is inside. That curiosity is half the sale.",ubB:"Open the box",ubC:"This moment is what people buy",ubCs:"Before the taste and before the price, there is the moment it opens.",ubD:"Open it again",ubE:"Open it from another angle",shT:"Every shot has a reason",shS:"Tap any shot to see why it is there.",shA:"Play the whole film",idT:"And the rest of the identity",hex:"Colour code copied",
   wkB:"Back",wkD:"Drag the picture to look around",wkN:(a,b)=>`${a} of ${b} visited`,wkE:"Tour complete. None of this was ever built.",wkC:"I want a brand like this",
   srcT:"It all started with these photos",srcS:"Ordinary phone photos, in an ordinary hand. Send me yours, and I will show you what your product can become.",srcB:"Send my product photos",filmT:"Then I made it move",adsT:"Then it became a campaign",
   phone:"Original phone photo",empty:"Work is being added soon.",prevR:"Previous",nextR:"Next",
@@ -87,6 +87,8 @@ function slides(w){
   pics(w.scene).forEach(x=>a.push({t:"img",src:P(x.image),cap:txt(x,"name")||nm(w),before:"",in:2}));
   pics(w.cards).forEach(x=>a.push({t:"img",src:P(x.image),cap:U.cdZ+" · "+txt(x,"name"),before:"",in:5}));
   if(w.unbox&&w.unbox.video)a.push({t:"video",src:P(w.unbox.video),poster:P(w.unbox.poster),cap:txt(w.unbox,"title")||U.ubA,in:6});
+  if(w.unbox&&w.unbox.video2)a.push({t:"video",src:P(w.unbox.video2),poster:P(w.unbox.poster2),cap:txt(w.unbox,"title")||U.ubA,in:6});
+  if(w.shots&&w.shots.video)a.push({t:"video",src:P(w.shots.video),poster:P(w.shots.poster),cap:txt(w.shots,"title")||U.shT,in:7});
   pics(w.walk).forEach(x=>a.push({t:"img",src:P(x.image),cap:txt(x,"name")||nm(w),before:"",in:4}));
   if(w.cover)a.push({t:"img",src:P(w.cover),cap:txt(w,"cover_caption")||nm(w),before:w.before?P(w.before):""});
   (w.gallery||[]).forEach(g=>{if(g&&g.video)a.push({t:"video",src:P(g.video),poster:g.image?P(g.image):"",cap:txt(g,"caption")||U.film});else if(g&&g.image)a.push({t:"img",src:P(g.image),cap:txt(g,"caption")||nm(w),text:txt(g,"text"),before:g.before?P(g.before):""})});
@@ -212,19 +214,45 @@ const hexes=w=>String(w.palette||"").match(/#[0-9a-f]{6}/gi)||[];
 /* unboxing: the visitor's own tap opens it */
 function unboxHTML(w,s){
   const u=w.unbox,t=esc(nm(w)),film=s.find(x=>x.t!=="img"&&!x.in),rest=s.filter(x=>x!==film&&!x.in),x=(k,d)=>esc(txt(u,k)||d);
-  return`<section class="ub"><div class="ub-g"><div class="ub-v"><video playsinline preload="none" poster="${esc(P(u.poster))}" src="${esc(vid(P(u.video)))}" aria-label="${t}"></video><button class="ub-o" type="button" aria-label="${U.ubB}"><i aria-hidden="true"></i>${ICON.hand}</button><button class="ib3 snd" type="button" aria-pressed="true">${ICON.snd}<span>${U.snd0}</span></button></div>
+  return`<section class="ub"><div class="ub-g"><div class="ub-v"><video playsinline preload="none" poster="${esc(P(u.poster))}" src="${esc(vid(P(u.video)))}" aria-label="${t}"></video>${u.video2?`<video class="ub-2" playsinline preload="none" poster="${esc(P(u.poster2))}" src="${esc(vid(P(u.video2)))}" aria-label="${t}"></video>`:""}<button class="ub-o" type="button" aria-label="${U.ubB}"><i aria-hidden="true"></i>${ICON.hand}</button><button class="ib3 snd" type="button" aria-pressed="true">${ICON.snd}<span>${U.snd0}</span></button></div>
   <div class="ub-t"><div class="ub-a"><h4>${x("title",U.ubA)}</h4><p>${x("text",U.ubAs)}</p></div><div class="ub-b"><h4>${x("after_title",U.ubC)}</h4><p>${x("after_text",U.ubCs)}</p></div><button class="btn ub-x" type="button">${U.ubB}</button></div></div></section>
+  ${w.shots&&w.shots.video?shotsHTML(w,s):""}
   ${film?`<h4 class="sh">${esc(txt(w,"film_title")||U.filmT)}</h4><div class="sf">${mainHTML(film,w).replace(/data-k="0"/g,`data-k="${s.indexOf(film)}"`)}</div>`:""}
   ${rest.length?`<div class="sh2"><h4>${esc(txt(w,"identity_title")||U.idT)}</h4>${txt(w,"identity_text")?`<p>${esc(txt(w,"identity_text"))}</p>`:""}</div>${rowsHTML(rest,s,hexes(w))}`:""}`;
 }
 function bindUnbox(el,u){
-  const v=el.querySelector("video"),g=el.querySelector(".ub-g"),b=el.querySelector(".ub-x"),at=+u.open_at||1.8;
-  const run=()=>{v.currentTime=0;g.classList.remove("end");g.classList.add("play");const p=v.play();if(p)p.catch(()=>g.classList.remove("play"))};
+  const vs=[...el.querySelectorAll("video")],g=el.querySelector(".ub-g"),b=el.querySelector(".ub-x"),at=[+u.open_at||1.8,+u.open_at2||1.8];let n=0;
+  const load=v=>{if(v&&v.preload!=="auto"){v.preload="auto";v.load()}};
+  const run=()=>{const v=vs[n];v.muted=el.querySelector(".snd").getAttribute("aria-pressed")!=="true";v.currentTime=0;g.classList.add("play");const p=v.play();if(p)p.catch(()=>g.classList.remove("play"));load(vs[1])};
   el.querySelector(".ub-o").addEventListener("click",run);b.addEventListener("click",run);
-  v.addEventListener("timeupdate",()=>{if(v.currentTime>at&&g.classList.contains("play")&&!g.classList.contains("seen")){g.classList.add("seen");b.textContent=U.ubD}});
-  v.addEventListener("ended",()=>{g.classList.remove("play");v.currentTime=0});
-  new IntersectionObserver(e=>{if(e[0].isIntersecting){if(v.preload!=="auto"){v.preload="auto";v.load()}}},{rootMargin:"500px"}).observe(el);
-  new IntersectionObserver(e=>{if(!e[0].isIntersecting&&!v.paused){v.pause();v.currentTime=0;g.classList.remove("play")}},{threshold:.15}).observe(el);
+  vs.forEach((v,i)=>{
+    v.addEventListener("timeupdate",()=>{if(v.currentTime>at[i]&&g.classList.contains("play"))g.classList.add("seen")});
+    v.addEventListener("ended",()=>{g.classList.remove("play");n=(i+1)%vs.length;vs[n].currentTime=0;vs.forEach((x,j)=>x.classList.toggle("on",j===n&&j>0));b.textContent=vs.length>1?U.ubE:U.ubD});
+  });
+  new IntersectionObserver(e=>{if(e[0].isIntersecting)load(vs[0])},{rootMargin:"500px"}).observe(el);
+  new IntersectionObserver(e=>{const v=vs[n];if(!e[0].isIntersecting&&!v.paused){v.pause();v.currentTime=0;g.classList.remove("play")}},{threshold:.15}).observe(el);
+}
+/* shots: one film, and the reason behind every shot in it */
+function shotsHTML(w,s){
+  const f=w.shots,k=s.findIndex(x=>x.in===7),l=pics(f.list);
+  return`<div class="sh2"><h4>${esc(txt(f,"title")||U.shT)}</h4>${txt(f,"text")?`<p>${esc(txt(f,"text"))}</p>`:""}</div><div class="fs"><div class="sf">${mainHTML(s[k],w).replace(/data-k="0"/g,`data-k="${k}"`)}</div>
+  ${l.length>1?`<div class="fs-l" role="group" aria-label="${esc(txt(f,"title")||U.shT)}">${l.map((x,i)=>`<button type="button" data-n="${i}" aria-pressed="false" aria-label="${esc(txt(x,"label"))}"><img src="${esc(P(x.image))}" alt="" loading="lazy" width="400" height="300"><i aria-hidden="true"></i><span aria-hidden="true"><b>${esc(txt(x,"label").replace(/\.$/,""))}</b>${esc(txt(x,"note"))}</span></button>`).join("")}</div><div class="fs-c" aria-live="polite"><p></p><button type="button" class="fs-a" hidden>${ICON.play}<span>${U.shA}</span></button></div>`:""}</div>`;
+}
+/* some servers cannot jump inside a film: keep it in memory first */
+const whole=v=>v._w||(v._w=(()=>{const c=v.querySelector("source"),u=v.src||c&&c.src||"";if(!/\.mp4/.test(u))return Promise.resolve();
+  return fetch(u).then(r=>r.ok?r.blob():Promise.reject()).then(b=>{v.dataset.mem=1;if(c)c.remove();v.src=URL.createObjectURL(new Blob([b],{type:"video/mp4"}));v.load();return new Promise(k=>v.readyState>1?k():v.addEventListener("loadeddata",k,{once:true}))}).catch(()=>{v._w=0})})());
+function bindShots(el,f){
+  const v=el.querySelector("video"),bt=[...el.querySelectorAll(".fs-l button")],l=pics(f.list),c=el.querySelector(".fs-c p"),a=el.querySelector(".fs-a");if(!bt.length)return;
+  const from=l.map(x=>+x.at||0),to=l.map((x,i)=>+x.to||(i<l.length-1?from[i+1]-.06:1e9));let hold=-1,was=true,ask=0;
+  const say=()=>{c.innerHTML=hold<0?esc(U.shS):`<b>${esc(txt(l[hold],"label"))}</b> ${esc(txt(l[hold],"note"))}`;a.hidden=hold<0;bt.forEach((b,i)=>b.setAttribute("aria-pressed",String(i===hold)))};
+  const play=()=>{const p=v.play();if(p)p.catch(()=>{})};
+  (function fr(){if(!el.isConnected)return;if(!v.paused||hold>=0){const t=v.currentTime;if(hold>=0&&(t>=to[hold]||t<from[hold]-.12)&&!v.seeking)v.currentTime=from[hold]+.02;
+    let n=hold;if(n<0)for(let i=0;i<l.length;i++)if(t>=from[i]&&t<to[i]+.3)n=i;
+    bt.forEach((b,i)=>{b.classList.toggle("on",i===n);b.style.setProperty("--t",i===n?Math.min(1,Math.max(0,(t-from[i])/(Math.min(to[i],v.duration||9)-from[i]))):0)})}requestAnimationFrame(fr)})();
+  bt.forEach((b,i)=>b.addEventListener("click",()=>{const m=++ask;if(hold<0)was=v.muted;hold=i;say();whole(v).then(()=>{if(m!==ask)return;v.muted=true;v.playbackRate=.5;v.currentTime=from[i]+.02;play()})}));
+  a.addEventListener("click",()=>{ask++;hold=-1;v.playbackRate=1;v.muted=was;v.currentTime=0;say();play()});
+  el.querySelector(".snd").addEventListener("click",()=>{if(hold>=0){hold=-1;v.playbackRate=1;say()}},true);
+  say();
 }
 /* walk: a shop that was never built, and the visitor walks through it */
 function walkHTML(w,s){
@@ -354,7 +382,7 @@ function render(){
   chs.querySelectorAll(".sx").forEach(bindStage);chs.querySelectorAll(".wl").forEach(bindWall);
   chs.querySelectorAll(".wd").forEach(x=>{const w=W[+x.closest(".ch").dataset.i];bindSwap(x.querySelector(".sw"),x.querySelector(".wd-l"),pics(w.worlds),3000)});
   chs.querySelectorAll(".sc").forEach(x=>{const w=W[+x.closest(".ch").dataset.i];bindSwap(x.querySelector(".sw"),x.querySelector(".sc-l"),pics(w.scene),2200)});chs.querySelectorAll(".lo").forEach(bindLogo);chs.querySelectorAll(".cd").forEach(bindCards);
-  chs.querySelectorAll(".ub").forEach(x=>bindUnbox(x,W[+x.closest(".ch").dataset.i].unbox));chs.querySelectorAll(".wk").forEach(x=>bindWalk(x,W[+x.closest(".ch").dataset.i]));
+  chs.querySelectorAll(".ub").forEach(x=>bindUnbox(x,W[+x.closest(".ch").dataset.i].unbox));chs.querySelectorAll(".fs").forEach(x=>bindShots(x,W[+x.closest(".ch").dataset.i].shots));chs.querySelectorAll(".wk").forEach(x=>bindWalk(x,W[+x.closest(".ch").dataset.i]));
   chs.querySelectorAll(".cmp").forEach(bindCmp);
   chs.querySelectorAll(".cmp.reveal").forEach(c=>rio.observe(c));
   chs.querySelectorAll(".vid video").forEach(v=>{if(!RM)vio.observe(v)});
@@ -363,8 +391,8 @@ function render(){
 chs.addEventListener("click",e=>{
   const ch=e.target.closest(".ch");if(!ch)return;const i=+ch.dataset.i;
   const k=e.target.closest("[data-k]");if(k){open(i,+k.dataset.k);return}
-  const snd=e.target.closest(".snd");if(snd){const v=snd.parentNode.querySelector("video");v.muted=!v.muted;snd.setAttribute("aria-pressed",String(!v.muted));snd.querySelector("span").textContent=v.muted?U.snd1:U.snd0;if(!v.muted&&!snd.closest(".ub")){v.currentTime=0;const p=v.play();if(p)p.catch(()=>{})}return}
-  if(e.target.closest(".vid video")){open(i,0);return}
+  const snd=e.target.closest(".snd");if(snd){const v=snd.parentNode.querySelector("video.on")||snd.parentNode.querySelector("video");v.muted=!v.muted;snd.setAttribute("aria-pressed",String(!v.muted));snd.querySelector("span").textContent=v.muted?U.snd1:U.snd0;if(!v.muted&&!snd.closest(".ub")){v.currentTime=0;const p=v.play();if(p)p.catch(()=>{})}return}
+  const vv=e.target.closest(".vid");if(vv&&e.target.tagName==="VIDEO"){const x=vv.querySelector(".exp");open(i,x?+x.dataset.k:0);return}
   const hx=e.target.closest("[data-hex]");if(hx){if(navigator.clipboard)navigator.clipboard.writeText(hx.dataset.hex).then(()=>toast(U.hex),()=>{});return}
   const cp=e.target.closest(".cp");if(cp){share(ch.id);return}
   const rn=e.target.closest("[data-r]");if(rn){const r=ch.querySelector(".rail"),dir=L==="ar"?-1:1;r.scrollBy({left:+rn.dataset.r*dir*r.clientWidth*.8,behavior:RM?"auto":"smooth"})}
