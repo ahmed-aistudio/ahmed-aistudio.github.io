@@ -2,6 +2,8 @@
 # publish.sh <source> <target> <address>: prepares the website for GitLab Pages
 set -e
 SRC=$1; OUT=$2; URL=${3%/}
+# GitLab may first offer a long temporary address; the pages always name the short one
+case "$URL" in *.gitlab.io*) URL=https://ahmed-aistudio.gitlab.io;; esac
 rm -rf "$OUT"; mkdir -p "$OUT"
 for f in index.html 404.html robots.txt sitemap.xml admin assets content en uploads; do cp -R "$SRC/$f" "$OUT/"; done
 for f in "$SRC"/*.png "$SRC"/*.jpg; do [ -f "$f" ] && cp "$f" "$OUT/"; done
